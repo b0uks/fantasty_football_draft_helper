@@ -1,0 +1,387 @@
+[
+  {
+    "team": "Los Angeles Rams",
+    "position": "WLB",
+    "player": "Byron Young",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "QB",
+    "player": "Matthew Stafford",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "QB",
+    "player": "Jimmy Garoppolo",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "QB",
+    "player": "Stetson Bennett",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RB",
+    "player": "Kyren Williams",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "KR",
+    "player": "Blake Corum",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "KR",
+    "player": "Jarquez Hunter",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WR",
+    "player": "Puka Nacua",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "KR",
+    "player": "Jordan Whittington",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WR",
+    "player": "Davante Adams",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WR",
+    "player": "Konata Mumpfield",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WR",
+    "player": "Tutu Atwell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "PR",
+    "player": "Xavier Smith",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "TE",
+    "player": "Tyler Higbee",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "TE",
+    "player": "Terrance Ferguson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "TE",
+    "player": "Colby Parkinson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "TE",
+    "player": "Davis Allen",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LT",
+    "player": "Alaric Jackson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LT",
+    "player": "D.J. Humphries",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LT",
+    "player": "David Quessenberry",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LG",
+    "player": "Steve Avila",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LG",
+    "player": "Justin Dedich",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "C",
+    "player": "Coleman Shelton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "C",
+    "player": "Beaux Limmer",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RG",
+    "player": "Kevin Dotson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RT",
+    "player": "Rob Havenstein",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RT",
+    "player": "Warren McClendon Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LDE",
+    "player": "Braden Fiske",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LDE",
+    "player": "Larrell Murchison",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LDE",
+    "player": "Desjuan Johnson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "NT",
+    "player": "Poona Ford",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "NT",
+    "player": "Ty Hamilton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RDE",
+    "player": "Kobie Turner",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RDE",
+    "player": "Tyler Davis",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WLB",
+    "player": "Josaiah Stewart",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "WLB",
+    "player": "Keir Thomas",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LILB",
+    "player": "Nate Landman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LILB",
+    "player": "Troy Reeder",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RILB",
+    "player": "Omar Speights",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RILB",
+    "player": "Shaun Dolac",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "SLB",
+    "player": "Jared Verse",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "SLB",
+    "player": "Nick Hampton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LCB",
+    "player": "Darious Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LCB",
+    "player": "Emmanuel Forbes Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "SS",
+    "player": "Kam Curl",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "SS",
+    "player": "Jaylen McCollough",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "FS",
+    "player": "Kamren Kinchens",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RCB",
+    "player": "Ahkello Witherspoon",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "RCB",
+    "player": "Cobie Durant",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "NB",
+    "player": "Quentin Lake",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "NB",
+    "player": "Josh Wallace",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "NB",
+    "player": "Shaun Jolly",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "PK",
+    "player": "Joshua Karty",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "H",
+    "player": "Ethan Evans",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Rams",
+    "position": "LS",
+    "player": "Alex Ward",
+    "rank": 1,
+    "drafted": false
+  }
+]

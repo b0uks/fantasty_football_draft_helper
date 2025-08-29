@@ -1,0 +1,422 @@
+[
+  {
+    "team": "Chicago Bears",
+    "position": "QB",
+    "player": "Caleb Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "QB",
+    "player": "Tyson Bagent",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "QB",
+    "player": "Case Keenum",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RB",
+    "player": "D'Andre Swift",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RB",
+    "player": "Roschon Johnson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RB",
+    "player": "Kyle Monangai",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RB",
+    "player": "Travis Homer",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WR",
+    "player": "DJ Moore",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WR",
+    "player": "Olamide Zaccheaus",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WR",
+    "player": "Rome Odunze",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WR",
+    "player": "Jahdae Walker",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WR",
+    "player": "Luther Burden",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "KR",
+    "player": "Devin Duvernay",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "TE",
+    "player": "Colston Loveland",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "TE",
+    "player": "Cole Kmet",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "TE",
+    "player": "Durham Smythe",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LT",
+    "player": "Braxton Jones",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LT",
+    "player": "Ozzy Trapilo",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LG",
+    "player": "Joe Thuney",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LG",
+    "player": "Luke Newman",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LG",
+    "player": "Bill Murray",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "C",
+    "player": "Drew Dalman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "C",
+    "player": "Doug Kramer Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RG",
+    "player": "Jonah Jackson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RG",
+    "player": "Ryan Bates",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RT",
+    "player": "Darnell Wright",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RT",
+    "player": "Kiran Amegadjie",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RT",
+    "player": "Theo Benedet",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDE",
+    "player": "Montez Sweat",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDE",
+    "player": "Daniel Hardy",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDE",
+    "player": "Austin Booker",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDT",
+    "player": "Grady Jarrett",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDT",
+    "player": "Shemar Turner",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LDT",
+    "player": "Chris Williams",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RDT",
+    "player": "Gervon Dexter Sr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RDT",
+    "player": "Andrew Billings",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RDE",
+    "player": "Dayo Odeyingbo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RDE",
+    "player": "Dominique Robinson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "WLB",
+    "player": "Tremaine Edmunds",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "MLB",
+    "player": "T.J. Edwards",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "MLB",
+    "player": "D'Marco Jackson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "MLB",
+    "player": "Amen Ogbongbemiga",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "SLB",
+    "player": "Ruben Hyppolite",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "SLB",
+    "player": "Noah Sewell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LCB",
+    "player": "Jaylon Johnson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LCB",
+    "player": "Nahshon Wright",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "SS",
+    "player": "Jaquan Brisker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "SS",
+    "player": "Elijah Hicks",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "FS",
+    "player": "Kevin Byard",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "FS",
+    "player": "Jonathan Owens",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "FS",
+    "player": "Tysheem Johnson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RCB",
+    "player": "Tyrique Stevenson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "RCB",
+    "player": "Terell Smith",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "NB",
+    "player": "Kyler Gordon",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "KR",
+    "player": "Josh Blackwell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "NB",
+    "player": "Nick McCloud",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "NB",
+    "player": "Zah Frazier",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "PK",
+    "player": "Cairo Santos",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "H",
+    "player": "Tory Taylor",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Chicago Bears",
+    "position": "LS",
+    "player": "Scott Daly",
+    "rank": 1,
+    "drafted": false
+  }
+]

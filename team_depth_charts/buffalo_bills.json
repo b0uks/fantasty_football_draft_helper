@@ -1,0 +1,415 @@
+[
+  {
+    "team": "Buffalo Bills",
+    "position": "QB",
+    "player": "Josh Allen",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "QB",
+    "player": "Mitchell Trubisky",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RB",
+    "player": "James Cook",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RB",
+    "player": "Ray Davis",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RB",
+    "player": "Ty Johnson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Khalil Shakir",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Elijah Moore",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Keon Coleman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Curtis Samuel",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Joshua Palmer",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WR",
+    "player": "Tyrell Shavers",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "TE",
+    "player": "Dalton Kincaid",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "TE",
+    "player": "Dawson Knox",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "TE",
+    "player": "Jackson Hawes",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "FB",
+    "player": "Reggie Gilliam",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LT",
+    "player": "Dion Dawkins",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LT",
+    "player": "Ryan Van Demark",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LT",
+    "player": "Chase Lundt",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LG",
+    "player": "David Edwards",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LG",
+    "player": "Alec Anderson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "C",
+    "player": "Connor McGovern",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "C",
+    "player": "Sedrick Van Pran-Granger",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RG",
+    "player": "O'Cyrus Torrence",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RT",
+    "player": "Spencer Brown",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RT",
+    "player": "Tylan Grable",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDE",
+    "player": "Greg Rousseau",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDE",
+    "player": "AJ Epenesa",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDE",
+    "player": "Javon Solomon",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDE",
+    "player": "Michael Hoecht SUSP",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDT",
+    "player": "Ed Oliver",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDT",
+    "player": "DeWayne Carter",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LDT",
+    "player": "Larry Ogunjobi SUSP",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RDT",
+    "player": "DaQuan Jones",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RDT",
+    "player": "T.J. Sanders",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RDT",
+    "player": "Deone Walker",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RDE",
+    "player": "Joey Bosa",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RDE",
+    "player": "Landon Jackson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WLB",
+    "player": "Shaq Thompson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "WLB",
+    "player": "Matt Milano",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "MLB",
+    "player": "Terrel Bernard",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "MLB",
+    "player": "Joe Andreessen",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "SLB",
+    "player": "Dorian Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LCB",
+    "player": "Tre'Davious White",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LCB",
+    "player": "Ja'Marcus Ingram",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LCB",
+    "player": "Maxwell Hairston",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "SS",
+    "player": "Taylor Rapp",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "SS",
+    "player": "Cam Lewis",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "FS",
+    "player": "Cole Bishop",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "FS",
+    "player": "Damar Hamlin",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "FS",
+    "player": "Sam Franklin Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "FS",
+    "player": "Wande Owens",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RCB",
+    "player": "Christian Benford",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "RCB",
+    "player": "Dorian Strong",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "NB",
+    "player": "Taron Johnson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "NB",
+    "player": "Jordan Hancock",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "KR",
+    "player": "Brandon Codrington",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "PK",
+    "player": "Tyler Bass",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "H",
+    "player": "Brad Robbins",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Buffalo Bills",
+    "position": "LS",
+    "player": "Reid Ferguson",
+    "rank": 1,
+    "drafted": false
+  }
+]

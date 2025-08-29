@@ -1,0 +1,401 @@
+[
+  {
+    "team": "Philadelphia Eagles",
+    "position": "QB",
+    "player": "Jalen Hurts",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "QB",
+    "player": "Tanner McKee",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "QB",
+    "player": "Sam Howell",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RB",
+    "player": "Saquon Barkley",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "KR",
+    "player": "Will Shipley",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "KR",
+    "player": "AJ Dillon",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "A.J. Brown",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "John Metchie",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "DeVonta Smith",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "Darius Cooper",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "Jahan Dotson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WR",
+    "player": "Johnny Wilson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "TE",
+    "player": "Dallas Goedert",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "TE",
+    "player": "Grant Calcaterra",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "TE",
+    "player": "Kylen Granson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "FB",
+    "player": "Ben VanSumeren",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LT",
+    "player": "Jordan Mailata",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LT",
+    "player": "Fred Johnson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LT",
+    "player": "Myles Hinton",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LG",
+    "player": "Landon Dickerson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "C",
+    "player": "Cam Jurgens",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "C",
+    "player": "Brett Toth",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "C",
+    "player": "Drew Kendall",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "C",
+    "player": "Willie Lampkin",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RG",
+    "player": "Tyler Steen",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RG",
+    "player": "Matt Pryor",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RT",
+    "player": "Lane Johnson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RT",
+    "player": "Cameron Williams",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LDE",
+    "player": "Moro Ojomo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "NT",
+    "player": "Jordan Davis",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "NT",
+    "player": "Ty Robinson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RDE",
+    "player": "Jalen Carter",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RDE",
+    "player": "Gabe Hall",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WLB",
+    "player": "Nolan Smith Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WLB",
+    "player": "Azeez Ojulari",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "WLB",
+    "player": "Ogbo Okoronkwo",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LILB",
+    "player": "Zack Baun",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LILB",
+    "player": "Jihaad Campbell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RILB",
+    "player": "Jeremiah Trotter Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RILB",
+    "player": "Smael Mondon Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RILB",
+    "player": "Nakobe Dean",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "SLB",
+    "player": "Jalyx Hunt",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "SLB",
+    "player": "Joshua Uche",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LCB",
+    "player": "Quinyon Mitchell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LCB",
+    "player": "Jakorian Bennett",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LCB",
+    "player": "Tariq Castro-Fields",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "SS",
+    "player": "Reed Blankenship",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "FS",
+    "player": "Sydney Brown",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "FS",
+    "player": "Andrew Mukuba",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "FS",
+    "player": "Lewis Cine",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RCB",
+    "player": "Adoree' Jackson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "RCB",
+    "player": "Kelee Ringo",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "PR",
+    "player": "Cooper DeJean",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "NB",
+    "player": "Mac McWilliams",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "PK",
+    "player": "Jake Elliott",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "H",
+    "player": "Braden Mann",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Philadelphia Eagles",
+    "position": "LS",
+    "player": "Charley Hughlett",
+    "rank": 1,
+    "drafted": false
+  }
+]

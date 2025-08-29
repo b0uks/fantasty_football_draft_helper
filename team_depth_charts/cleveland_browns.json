@@ -1,0 +1,443 @@
+[
+  {
+    "team": "Cleveland Browns",
+    "position": "QB",
+    "player": "Joe Flacco",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "QB",
+    "player": "Dillon Gabriel",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "QB",
+    "player": "Shedeur Sanders",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "QB",
+    "player": "Deshaun Watson",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RB",
+    "player": "Jerome Ford",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RB",
+    "player": "Quinshon Judkins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RB",
+    "player": "Dylan Sampson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RB",
+    "player": "Raheim Sanders",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Jerry Jeudy",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Isaiah Bond",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "David Bell",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Cedric Tillman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "KR",
+    "player": "DeAndre Carter",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Cade McDonald",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Jamari Thrash",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WR",
+    "player": "Gage Larvadain",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "TE",
+    "player": "David Njoku",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "TE",
+    "player": "Harold Fannin Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "TE",
+    "player": "Blake Whiteheart",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LT",
+    "player": "Dawand Jones",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LT",
+    "player": "Cornelius Lucas",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LG",
+    "player": "Joel Bitonio",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LG",
+    "player": "Teven Jenkins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "C",
+    "player": "Ethan Pocic",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "C",
+    "player": "Luke Wypler",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "C",
+    "player": "Justin Osborne",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RG",
+    "player": "Wyatt Teller",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RG",
+    "player": "Zak Zinter",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RG",
+    "player": "KT Leveston",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RT",
+    "player": "Jack Conklin",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LDE",
+    "player": "Myles Garrett",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LDE",
+    "player": "Joe Tryon-Shoyinka",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LDE",
+    "player": "Cameron Thomas",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LDT",
+    "player": "Maliek Collins",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LDT",
+    "player": "Shelby Harris",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RDT",
+    "player": "Mason Graham",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RDT",
+    "player": "Mike Hall Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RDT",
+    "player": "Adin Huntington",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RDE",
+    "player": "Alex Wright",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RDE",
+    "player": "Isaiah McGuire",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WLB",
+    "player": "Mohamoud Diabate",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WLB",
+    "player": "Jerome Baker",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WLB",
+    "player": "Easton Mascarenas-Arnold",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "WLB",
+    "player": "Jeremiah Owusu-Koramoah",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "MLB",
+    "player": "Carson Schwesinger",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "MLB",
+    "player": "Nathaniel Watson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "SLB",
+    "player": "Devin Bush",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "SLB",
+    "player": "Winston Reid",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LCB",
+    "player": "Denzel Ward",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LCB",
+    "player": "Jarrick Bernard-Converse",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LCB",
+    "player": "Anthony Kendall",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "SS",
+    "player": "Grant Delpit",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "SS",
+    "player": "Rayshawn Jenkins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "SS",
+    "player": "Donovan McMillon",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "FS",
+    "player": "Ronnie Hickman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "FS",
+    "player": "Damontae Kazee",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RCB",
+    "player": "Greg Newsome II",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "RCB",
+    "player": "Martin Emerson Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "NB",
+    "player": "Cameron Mitchell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "NB",
+    "player": "Myles Harden",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "PK",
+    "player": "Andre Szmyt",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "H",
+    "player": "Corey Bojorquez",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Cleveland Browns",
+    "position": "LS",
+    "player": "Rex Sunahara",
+    "rank": 1,
+    "drafted": false
+  }
+]

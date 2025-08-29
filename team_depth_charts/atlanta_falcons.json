@@ -1,0 +1,436 @@
+[
+  {
+    "team": "Atlanta Falcons",
+    "position": "QB",
+    "player": "Michael Penix Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "QB",
+    "player": "Kirk Cousins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "QB",
+    "player": "Emory Jones",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RB",
+    "player": "Bijan Robinson",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RB",
+    "player": "Tyler Allgeier",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RB",
+    "player": "Nathan Carter",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WR",
+    "player": "Drake London",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WR",
+    "player": "KhaDarel Hodge",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "KR",
+    "player": "Jamal Agnew",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WR",
+    "player": "Darnell Mooney",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WR",
+    "player": "Casey Washington",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "KR",
+    "player": "Ray-Ray McCloud",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WR",
+    "player": "David Sills",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "TE",
+    "player": "Kyle Pitts Sr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "TE",
+    "player": "Charlie Woerner",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "TE",
+    "player": "Teagan Quitoriano",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "TE",
+    "player": "Feleipe Franks",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LT",
+    "player": "Jake Matthews",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LT",
+    "player": "Storm Norton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LT",
+    "player": "Tyrone Wheatley Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LG",
+    "player": "Matthew Bergeron",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LG",
+    "player": "Elijah Wilkinson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "C",
+    "player": "Ryan Neuzil",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "C",
+    "player": "Jovaughn Gwyn",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RG",
+    "player": "Chris Lindstrom",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RG",
+    "player": "Kyle Hinton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RT",
+    "player": "Michael Jerrell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RT",
+    "player": "Jack Nelson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RT",
+    "player": "Kaleb McGary",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LDE",
+    "player": "Zach Harrison",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "NT",
+    "player": "Ruke Orhorhoro",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "NT",
+    "player": "LaCale London",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RDE",
+    "player": "David Onyemata",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RDE",
+    "player": "Brandon Dorlus",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RDE",
+    "player": "Ta'Quon Graham",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WLB",
+    "player": "Leonard Floyd",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "WLB",
+    "player": "James Pearce Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LILB",
+    "player": "Kaden Elliss",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LILB",
+    "player": "JD Bertrand",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LILB",
+    "player": "Josh Woods",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RILB",
+    "player": "Divine Deablo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RILB",
+    "player": "DeAngelo Malone",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RILB",
+    "player": "Troy Andersen",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SLB",
+    "player": "Arnold Ebiketie",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SLB",
+    "player": "Jalon Walker",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SLB",
+    "player": "Bralen Trice",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LCB",
+    "player": "A.J. Terrell Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SS",
+    "player": "Jessie Bates",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SS",
+    "player": "DeMarcco Hellams",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "SS",
+    "player": "Malik Verdon",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "FS",
+    "player": "Xavier Watts",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "FS",
+    "player": "Jordan Fuller",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "KR",
+    "player": "Mike Hughes",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RCB",
+    "player": "Clark Phillips III",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "KR",
+    "player": "Natrone Brooks",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "RCB",
+    "player": "Grayland Arnold",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "NB",
+    "player": "Billy Bowman Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "PR",
+    "player": "Dee Alford",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "NB",
+    "player": "Mike Ford Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "PK",
+    "player": "Younghoe Koo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "H",
+    "player": "Bradley Pinion",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Atlanta Falcons",
+    "position": "LS",
+    "player": "Liam McCullough",
+    "rank": 1,
+    "drafted": false
+  }
+]

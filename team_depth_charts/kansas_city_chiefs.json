@@ -1,0 +1,422 @@
+[
+  {
+    "team": "Kansas City Chiefs",
+    "position": "QB",
+    "player": "Patrick Mahomes",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "QB",
+    "player": "Gardner Minshew",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RB",
+    "player": "Isiah Pacheco",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RB",
+    "player": "Kareem Hunt",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RB",
+    "player": "Elijah Mitchell",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "KR",
+    "player": "Brashard Smith",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Xavier Worthy",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Jalen Royals",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "KR",
+    "player": "Nikko Remigio",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Hollywood Brown",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Tyquan Thornton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Rashee Rice SUSP",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "JuJu Smith-Schuster",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WR",
+    "player": "Jason Brownlee",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "TE",
+    "player": "Travis Kelce",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "TE",
+    "player": "Noah Gray",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "TE",
+    "player": "Jared Wiley",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "TE",
+    "player": "Robert Tonyan",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LT",
+    "player": "Josh Simmons",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LT",
+    "player": "Wanya Morris",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LG",
+    "player": "Kingsley Suamataia",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LG",
+    "player": "Mike Caliendo",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "C",
+    "player": "Creed Humphrey",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "C",
+    "player": "Hunter Nourzad",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RG",
+    "player": "Trey Smith",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RG",
+    "player": "Ethan Driskell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RT",
+    "player": "Jawaan Taylor",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RT",
+    "player": "Jaylon Moore",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDE",
+    "player": "George Karlaftis",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDE",
+    "player": "Charles Omenihu",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDE",
+    "player": "Malik Herring",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDE",
+    "player": "BJ Thompson",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDT",
+    "player": "Chris Jones",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LDT",
+    "player": "Jerry Tillery",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RDT",
+    "player": "Omarr Norman-Lott",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RDT",
+    "player": "Derrick Nnadi",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RDE",
+    "player": "Mike Danna",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RDE",
+    "player": "Ashton Gillotte",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RDE",
+    "player": "Felix Anudike-Uzomah",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WLB",
+    "player": "Drue Tranquill",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "WLB",
+    "player": "Jeffrey Bassa",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "MLB",
+    "player": "Nick Bolton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "MLB",
+    "player": "Jack Cochrane",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "MLB",
+    "player": "Brandon George",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "SLB",
+    "player": "Leo Chenal",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "SLB",
+    "player": "Cooper McDonald",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LCB",
+    "player": "Trent McDuffie",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LCB",
+    "player": "Nazeeh Johnson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LCB",
+    "player": "Eric Scott Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "SS",
+    "player": "Chamarri Conner",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "SS",
+    "player": "Deon Bush",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "FS",
+    "player": "Bryan Cook",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "FS",
+    "player": "Jaden Hicks",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RCB",
+    "player": "Kristian Fulton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RCB",
+    "player": "Nohl Williams",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "RCB",
+    "player": "Joshua Williams",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "NB",
+    "player": "Jaylen Watson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "PK",
+    "player": "Harrison Butker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "H",
+    "player": "Matt Araiza",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Kansas City Chiefs",
+    "position": "LS",
+    "player": "James Winchester",
+    "rank": 1,
+    "drafted": false
+  }
+]

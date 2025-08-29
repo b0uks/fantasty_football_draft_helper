@@ -1,0 +1,10 @@
+{
+  "espn_draft_url": "https://fantasy.espn.com/football/draft?leagueId=12345",
+  "poll_interval": 30,
+  "max_retries": 3,
+  "timeout": 10,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36",
+  "draft_type": "snake",
+  "auto_save": true,
+  "notification_enabled": true
+}

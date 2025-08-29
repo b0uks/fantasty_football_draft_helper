@@ -1,0 +1,471 @@
+[
+  {
+    "team": "San Francisco 49ers",
+    "position": "QB",
+    "player": "Brock Purdy",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "QB",
+    "player": "Mac Jones",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "QB",
+    "player": "Kurtis Rourke",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "QB",
+    "player": "Carter Bradley",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RB",
+    "player": "Christian McCaffrey",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RB",
+    "player": "Brian Robinson Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "KR",
+    "player": "Isaac Guerendo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RB",
+    "player": "Jordan James",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Jauan Jennings",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "KR",
+    "player": "Skyy Moore",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Brandon Aiyuk",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Ricky Pearsall",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "PR",
+    "player": "Jordan Watkins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "PR",
+    "player": "Jacob Cowing",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Russell Gage Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Demarcus Robinson SUSP",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WR",
+    "player": "Trent Taylor",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "TE",
+    "player": "George Kittle",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "TE",
+    "player": "Luke Farrell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "TE",
+    "player": "Jake Tonges",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "FB",
+    "player": "Kyle Juszczyk",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LT",
+    "player": "Trent Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LT",
+    "player": "Spencer Burford",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LT",
+    "player": "Isaiah Prince",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LG",
+    "player": "Ben Bartch",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LG",
+    "player": "Connor Colby",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "C",
+    "player": "Jake Brendel",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "C",
+    "player": "Matt Hennessy",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RG",
+    "player": "Dominick Puni",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RG",
+    "player": "Drew Moss",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RT",
+    "player": "Colton McKivitz",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RT",
+    "player": "Austen Pleasants",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RT",
+    "player": "Isaac Alarcon SUSP",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDE",
+    "player": "Mykel Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDE",
+    "player": "Yetur Gross-Matos",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDE",
+    "player": "Bryce Huff",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDT",
+    "player": "CJ West",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDT",
+    "player": "Kalia Davis",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDT",
+    "player": "Jordan Jefferson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LDT",
+    "player": "Kevin Givens",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDT",
+    "player": "Jordan Elliott",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDT",
+    "player": "Alfred Collins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDE",
+    "player": "Nick Bosa",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDE",
+    "player": "Sam Okuayinonu",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDE",
+    "player": "Robert Beal Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RDE",
+    "player": "Tarron Jackson",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WLB",
+    "player": "Dee Winters",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "WLB",
+    "player": "Nick Martin",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "MLB",
+    "player": "Fred Warner",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "MLB",
+    "player": "Tatum Bethune",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "SLB",
+    "player": "Luke Gifford",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LCB",
+    "player": "Renardo Green",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LCB",
+    "player": "Tre Tomlinson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "SS",
+    "player": "Ji'Ayir Brown",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "SS",
+    "player": "Siran Neal",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "FS",
+    "player": "Jason Pinnock",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "FS",
+    "player": "Marques Sigle",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "FS",
+    "player": "Malik Mustapha",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RCB",
+    "player": "Deommodore Lenoir",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RCB",
+    "player": "Darrell Luter Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "RCB",
+    "player": "Jakob Robinson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "NB",
+    "player": "Upton Stout",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "NB",
+    "player": "Chase Lucas",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "NB",
+    "player": "Tre Brown",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "PK",
+    "player": "Jake Moody",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "H",
+    "player": "Thomas Morstead",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "San Francisco 49ers",
+    "position": "LS",
+    "player": "Jon Weeks",
+    "rank": 1,
+    "drafted": false
+  }
+]

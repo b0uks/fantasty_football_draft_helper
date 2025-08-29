@@ -1,0 +1,429 @@
+[
+  {
+    "team": "Los Angeles Chargers",
+    "position": "QB",
+    "player": "Justin Herbert",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "QB",
+    "player": "Trey Lance",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RB",
+    "player": "Omarion Hampton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RB",
+    "player": "Najee Harris",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "KR",
+    "player": "Hassan Haskins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "PR",
+    "player": "Ladd McConkey",
+    "rank": 2,
+    "drafted": true
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WR",
+    "player": "Tre' Harris",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WR",
+    "player": "Quentin Johnston",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "KR",
+    "player": "KeAndre Lambert-Smith",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WR",
+    "player": "Keenan Allen",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "KR",
+    "player": "Derius Davis",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "TE",
+    "player": "Will Dissly",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "TE",
+    "player": "Tyler Conklin",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "TE",
+    "player": "Oronde Gadsden",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "TE",
+    "player": "Tucker Fisk",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LDE",
+    "player": "Scott Matlock",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LT",
+    "player": "Joe Alt",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LT",
+    "player": "Rashawn Slater",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LG",
+    "player": "Zion Johnson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "C",
+    "player": "Bradley Bozeman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "C",
+    "player": "Andre James",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RG",
+    "player": "Mekhi Becton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RG",
+    "player": "Jamaree Salyer",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RT",
+    "player": "Trey Pipkins",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RT",
+    "player": "Savion Washington",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LDE",
+    "player": "Da'Shawn Hand",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LDE",
+    "player": "Justin Eboigbe",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "NT",
+    "player": "Teair Tart",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "NT",
+    "player": "Jamaree Caldwell",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RDE",
+    "player": "Otito Ogbonnia",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RDE",
+    "player": "Naquan Jones",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RDE",
+    "player": "Josh Fuga",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WLB",
+    "player": "Tuli Tuipulotu",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WLB",
+    "player": "Kyle Kennard",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "WLB",
+    "player": "Caleb Murphy",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LILB",
+    "player": "Daiyan Henley",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RILB",
+    "player": "Troy Dye",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LILB",
+    "player": "Marlowe Wax",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RILB",
+    "player": "Denzel Perryman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RILB",
+    "player": "Del'Shawn Phillips",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RILB",
+    "player": "Junior Colson",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "SLB",
+    "player": "Khalil Mack",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "SLB",
+    "player": "Bud Dupree",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LCB",
+    "player": "Donte Jackson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LCB",
+    "player": "Deane Leonard",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LCB",
+    "player": "Jordan Oladokun",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "SS",
+    "player": "Derwin James Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "SS",
+    "player": "RJ Mickens",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "SS",
+    "player": "Jaylen Jones",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "FS",
+    "player": "Alohi Gilman",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "FS",
+    "player": "Elijah Molden",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "FS",
+    "player": "Kendall Williamson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RCB",
+    "player": "Cam Hart",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RCB",
+    "player": "Benjamin St-Juste",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RCB",
+    "player": "Nikko Reed",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "RCB",
+    "player": "Eric Rogers",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "NB",
+    "player": "Tarheeb Still",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "NB",
+    "player": "Ja'Sir Taylor",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "PK",
+    "player": "Cameron Dicker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "H",
+    "player": "JK Scott",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Los Angeles Chargers",
+    "position": "LS",
+    "player": "Josh Harris",
+    "rank": 1,
+    "drafted": false
+  }
+]

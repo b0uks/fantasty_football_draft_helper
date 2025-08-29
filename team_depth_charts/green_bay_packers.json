@@ -1,0 +1,422 @@
+[
+  {
+    "team": "Green Bay Packers",
+    "position": "QB",
+    "player": "Jordan Love",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "QB",
+    "player": "Malik Willis",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RB",
+    "player": "Josh Jacobs",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RB",
+    "player": "Emanuel Wilson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RB",
+    "player": "Chris Brooks",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RB",
+    "player": "MarShawn Lloyd",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "PR",
+    "player": "Jayden Reed",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "WR",
+    "player": "Dontayvion Wicks",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "WR",
+    "player": "Christian Watson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "KR",
+    "player": "Matthew Golden",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "KR",
+    "player": "Savion Williams",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "WR",
+    "player": "Romeo Doubs",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "WR",
+    "player": "Malik Heath",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "TE",
+    "player": "Tucker Kraft",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "TE",
+    "player": "Luke Musgrave",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "TE",
+    "player": "Ben Sims",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "TE",
+    "player": "John FitzPatrick",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LT",
+    "player": "Rasheed Walker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LT",
+    "player": "Jordan Morgan",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LT",
+    "player": "John Williams",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LG",
+    "player": "Aaron Banks",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LG",
+    "player": "Donovan Jennings",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "C",
+    "player": "Elgton Jenkins",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "C",
+    "player": "Jacob Monk",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RG",
+    "player": "Sean Rhyan",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RG",
+    "player": "Travis Glover",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RT",
+    "player": "Zach Tom",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RT",
+    "player": "Anthony Belton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RT",
+    "player": "Darian Kinnard",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDE",
+    "player": "Rashan Gary",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDE",
+    "player": "Brenton Cox Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDE",
+    "player": "Barryn Sorrell",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDT",
+    "player": "Colby Wooden",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDT",
+    "player": "Karl Brooks",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LDT",
+    "player": "Nazir Stackhouse",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDT",
+    "player": "Devonte Wyatt",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDT",
+    "player": "Warren Brinson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDE",
+    "player": "Micah Parsons",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDE",
+    "player": "Lukas Van Ness",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDE",
+    "player": "Kingsley Enagbare",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RDE",
+    "player": "Collin Oliver",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "WLB",
+    "player": "Quay Walker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "MLB",
+    "player": "Edgerrin Cooper",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "MLB",
+    "player": "Nick Niemann",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "SLB",
+    "player": "Isaiah McDuffie",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "SLB",
+    "player": "Ty'Ron Hopper",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "KR",
+    "player": "Keisean Nixon",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LCB",
+    "player": "Kamal Hadden",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "SS",
+    "player": "Evan Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "SS",
+    "player": "Omar Brown",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "FS",
+    "player": "Xavier McKinney",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "FS",
+    "player": "Zayne Anderson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "FS",
+    "player": "Kitan Oladapo",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RCB",
+    "player": "Nate Hobbs",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "RCB",
+    "player": "Bo Melton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "NB",
+    "player": "Carrington Valentine",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "NB",
+    "player": "Javon Bullard",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "PK",
+    "player": "Brandon McManus",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "H",
+    "player": "Daniel Whelan",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Green Bay Packers",
+    "position": "LS",
+    "player": "Matt Orzech",
+    "rank": 1,
+    "drafted": false
+  }
+]

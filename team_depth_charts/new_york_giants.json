@@ -1,0 +1,429 @@
+[
+  {
+    "team": "New York Giants",
+    "position": "QB",
+    "player": "Russell Wilson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "QB",
+    "player": "Jaxson Dart",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "QB",
+    "player": "Jameis Winston",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "KR",
+    "player": "Tyrone Tracy Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "KR",
+    "player": "Devin Singletary",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RB",
+    "player": "Cam Skattebo",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RB",
+    "player": "Eric Gray",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Malik Nabers",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Jalin Hyatt",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Da'Quan Felton",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Wan'Dale Robinson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Beaux Collins",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Darius Slayton",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WR",
+    "player": "Bryce Ford-Wheaton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "TE",
+    "player": "Theo Johnson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "TE",
+    "player": "Daniel Bellinger",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "TE",
+    "player": "Chris Manhertz",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "TE",
+    "player": "Thomas Fidone",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LT",
+    "player": "Andrew Thomas",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LG",
+    "player": "James Hudson",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LT",
+    "player": "Joshua Ezeudu",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LG",
+    "player": "Jon Runyan",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LG",
+    "player": "Aaron Stinnie",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "C",
+    "player": "John Michael Schmitz Jr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "C",
+    "player": "Austin Schlottmann",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RG",
+    "player": "Greg Van Roten",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RG",
+    "player": "Evan Neal",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RT",
+    "player": "Jermaine Eluemunor",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RT",
+    "player": "Marcus Mbow",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LDE",
+    "player": "Rakeem Nunez-Roches Sr.",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LDE",
+    "player": "Darius Alexander",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "NT",
+    "player": "Dexter Lawrence II",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "NT",
+    "player": "D.J. Davidson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RDE",
+    "player": "Roy Robertson-Harris",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WLB",
+    "player": "Brian Burns",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WLB",
+    "player": "Abdul Carter",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "WLB",
+    "player": "Victor Dimukeje",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LILB",
+    "player": "Bobby Okereke",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LILB",
+    "player": "Darius Muasau",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LILB",
+    "player": "Demetrius Flannigan-Fowles",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RILB",
+    "player": "Micah McFadden",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RILB",
+    "player": "Chris Board",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "SLB",
+    "player": "Kayvon Thibodeaux",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "SLB",
+    "player": "Chauncey Golston",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LCB",
+    "player": "Paulson Adebo",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LCB",
+    "player": "Art Green",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LCB",
+    "player": "Rico Payton",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LCB",
+    "player": "Tre Hawkins III",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "SS",
+    "player": "Tyler Nubin",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "SS",
+    "player": "Dane Belton",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "SS",
+    "player": "Beau Brade",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "FS",
+    "player": "Jevon Holland",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "FS",
+    "player": "Anthony Johnson Jr.",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RCB",
+    "player": "Deonte Banks",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "RCB",
+    "player": "Cor'Dale Flott",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "NB",
+    "player": "Dru Phillips",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "NB",
+    "player": "Nic Jones",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "NB",
+    "player": "TJ Moore",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "PK",
+    "player": "Graham Gano",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "H",
+    "player": "Jamie Gillan",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "New York Giants",
+    "position": "LS",
+    "player": "Casey Kreiter",
+    "rank": 1,
+    "drafted": false
+  }
+]

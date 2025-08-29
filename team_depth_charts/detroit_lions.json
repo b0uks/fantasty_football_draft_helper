@@ -1,0 +1,443 @@
+[
+  {
+    "team": "Detroit Lions",
+    "position": "RDT",
+    "player": "Chris Smith",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "QB",
+    "player": "Jared Goff",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "QB",
+    "player": "Kyle Allen",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RB",
+    "player": "Jahmyr Gibbs",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RB",
+    "player": "David Montgomery",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RB",
+    "player": "Craig Reynolds",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RB",
+    "player": "Sione Vaki",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WR",
+    "player": "Amon-Ra St. Brown",
+    "rank": 1,
+    "drafted": true
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WR",
+    "player": "Isaac TeSlaa",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WR",
+    "player": "Jameson Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WR",
+    "player": "Dominic Lovett",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "KR",
+    "player": "Kalif Raymond",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "TE",
+    "player": "Sam LaPorta",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "TE",
+    "player": "Brock Wright",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "TE",
+    "player": "Shane Zylstra",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "TE",
+    "player": "Kenny Yeboah",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LT",
+    "player": "Taylor Decker",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LT",
+    "player": "Giovanni Manu",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LT",
+    "player": "Justin Herron",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LG",
+    "player": "Christian Mahogany",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LG",
+    "player": "Miles Frazier",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "C",
+    "player": "Graham Glasgow",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "C",
+    "player": "Kingsley Eguakun",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RG",
+    "player": "Tate Ratledge",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RG",
+    "player": "Kayode Awosika",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RG",
+    "player": "Colby Sorsdal",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RT",
+    "player": "Penei Sewell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RT",
+    "player": "Jamarco Jones",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDE",
+    "player": "Aidan Hutchinson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDE",
+    "player": "Al-Quadin Muhammad",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDE",
+    "player": "Tyrus Wheat",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDT",
+    "player": "Tyleik Williams",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDT",
+    "player": "Mekhi Wingo",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDT",
+    "player": "Alim McNeill",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LDT",
+    "player": "Levi Onwuzurike",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDT",
+    "player": "DJ Reader",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDT",
+    "player": "Roy Lopez",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDT",
+    "player": "Pat O'Connor",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDE",
+    "player": "Marcus Davenport",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDE",
+    "player": "Tyler Lacy",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RDE",
+    "player": "Josh Paschal",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WLB",
+    "player": "Alex Anzalone",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WLB",
+    "player": "Grant Stuard",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WLB",
+    "player": "Trevor Nowaske",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "WLB",
+    "player": "Malcolm Rodriguez",
+    "rank": 4,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "MLB",
+    "player": "Jack Campbell",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "MLB",
+    "player": "Zach Cunningham",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "SLB",
+    "player": "Derrick Barnes",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "SLB",
+    "player": "Ezekiel Turner",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LCB",
+    "player": "Terrion Arnold",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "KR",
+    "player": "Khalil Dorsey",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "SS",
+    "player": "Brian Branch",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "SS",
+    "player": "Dan Jackson",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "FS",
+    "player": "Kerby Joseph",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "FS",
+    "player": "Daniel Thomas",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RCB",
+    "player": "D.J. Reed",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RCB",
+    "player": "Rock Ya-Sin",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "RCB",
+    "player": "Ennis Rakestraw Jr.",
+    "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "NB",
+    "player": "Amik Robertson",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "NB",
+    "player": "Avonte Maddox",
+    "rank": 2,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "PK",
+    "player": "Jake Bates",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "H",
+    "player": "Jack Fox",
+    "rank": 1,
+    "drafted": false
+  },
+  {
+    "team": "Detroit Lions",
+    "position": "LS",
+    "player": "Hogan Hatten",
+    "rank": 1,
+    "drafted": false
+  }
+]
