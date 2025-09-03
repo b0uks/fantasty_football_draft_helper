@@ -22,7 +22,7 @@
   },
   {
     "team": "Jacksonville Jaguars",
-    "position": "KR",
+    "position": "RB",
     "player": "Tank Bigsby",
     "rank": 2,
     "drafted": false
@@ -46,27 +46,20 @@
     "position": "WR",
     "player": "Brian Thomas Jr.",
     "rank": 1,
-    "drafted": true
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "KR",
-    "player": "Parker Washington",
-    "rank": 1,
     "drafted": false
   },
   {
     "team": "Jacksonville Jaguars",
     "position": "WR",
-    "player": "Eli Pancol",
-    "rank": 3,
+    "player": "Parker Washington",
+    "rank": 2,
     "drafted": false
   },
   {
     "team": "Jacksonville Jaguars",
-    "position": "LCB",
+    "position": "WR",
     "player": "Travis Hunter",
-    "rank": 2,
+    "rank": 1,
     "drafted": false
   },
   {
@@ -109,300 +102,6 @@
     "position": "TE",
     "player": "Johnny Mundt",
     "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LT",
-    "player": "Walker Little",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LG",
-    "player": "Ezra Cleveland",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LG",
-    "player": "Wyatt Milum",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LG",
-    "player": "Cooper Hodges",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "C",
-    "player": "Robert Hainsey",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "C",
-    "player": "Jonah Monheim",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RG",
-    "player": "Patrick Mekari",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RG",
-    "player": "Chuma Edoga",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RT",
-    "player": "Anton Harrison",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RT",
-    "player": "Cole Van Lanen",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDE",
-    "player": "Josh Hines-Allen",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDE",
-    "player": "Dawuane Smoot",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDE",
-    "player": "Danny Striggow",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDT",
-    "player": "DaVon Hamilton",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDT",
-    "player": "Khalen Saunders",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LDT",
-    "player": "Austin Johnson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RDT",
-    "player": "Arik Armstead",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RDT",
-    "player": "Maason Smith",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RDE",
-    "player": "Travon Walker",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RDE",
-    "player": "Emmanuel Ogbah",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RDE",
-    "player": "BJ Green",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "WLB",
-    "player": "Foyesade Oluokun",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "MLB",
-    "player": "Devin Lloyd",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SLB",
-    "player": "Ventrell Miller",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "MLB",
-    "player": "Jack Kiser",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SLB",
-    "player": "Yasir Abdullah",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SLB",
-    "player": "Dennis Gardeck",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SLB",
-    "player": "Jalen McLeod",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LCB",
-    "player": "Jarrian Jones",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SS",
-    "player": "Eric Murray",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SS",
-    "player": "Darnell Savage",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "SS",
-    "player": "Rayuan Lane",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "FS",
-    "player": "Andrew Wingard",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "FS",
-    "player": "Antonio Johnson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "FS",
-    "player": "Caleb Ransaw",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RCB",
-    "player": "Tyson Campbell",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "RCB",
-    "player": "Montaric Brown",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "NB",
-    "player": "Jourdan Lewis",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "NB",
-    "player": "Christian Braswell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "PK",
-    "player": "Cam Little",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "H",
-    "player": "Logan Cooke",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Jacksonville Jaguars",
-    "position": "LS",
-    "player": "Ross Matiscik",
-    "rank": 1,
     "drafted": false
   }
 ]

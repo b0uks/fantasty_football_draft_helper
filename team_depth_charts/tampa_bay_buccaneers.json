@@ -18,20 +18,20 @@
     "position": "RB",
     "player": "Bucky Irving",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Tampa Bay Buccaneers",
-    "position": "KR",
+    "position": "RB",
     "player": "Rachaad White",
     "rank": 2,
     "drafted": false
   },
   {
     "team": "Tampa Bay Buccaneers",
-    "position": "KR",
+    "position": "RB",
     "player": "Sean Tucker",
-    "rank": 1,
+    "rank": 3,
     "drafted": false
   },
   {
@@ -50,9 +50,9 @@
   },
   {
     "team": "Tampa Bay Buccaneers",
-    "position": "KR",
+    "position": "WR",
     "player": "Tez Johnson",
-    "rank": 3,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -78,16 +78,16 @@
   },
   {
     "team": "Tampa Bay Buccaneers",
-    "position": "PR",
+    "position": "WR",
     "player": "Jalen McMillan",
-    "rank": 4,
+    "rank": 3,
     "drafted": false
   },
   {
     "team": "Tampa Bay Buccaneers",
-    "position": "KR",
+    "position": "WR",
     "player": "Emeka Egbuka",
-    "rank": 4,
+    "rank": 1,
     "drafted": false
   },
   {
@@ -130,314 +130,6 @@
     "position": "TE",
     "player": "Devin Culp",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LT",
-    "player": "Tristan Wirfs",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LT",
-    "player": "Charlie Heck",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LT",
-    "player": "Benjamin Chukwuma",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LG",
-    "player": "Ben Bredeson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LG",
-    "player": "Elijah Klein",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "C",
-    "player": "Graham Barton",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "C",
-    "player": "Jake Majors",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RG",
-    "player": "Cody Mauch",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RG",
-    "player": "Raiqwon O'Neal",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RT",
-    "player": "Luke Goedeke",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LDE",
-    "player": "Calijah Kancey",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "NT",
-    "player": "Vita Vea",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "NT",
-    "player": "Greg Gaines",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RDE",
-    "player": "Logan Hall",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RDE",
-    "player": "Elijah Roberts",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "WLB",
-    "player": "Yaya Diaby",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "WLB",
-    "player": "Chris Braswell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "WLB",
-    "player": "David Walker",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LILB",
-    "player": "SirVocea Dennis",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LILB",
-    "player": "John Bullock",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LILB",
-    "player": "Antonio Grier Jr.",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RILB",
-    "player": "Lavonte David",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RILB",
-    "player": "Deion Jones",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SLB",
-    "player": "Haason Reddick",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SLB",
-    "player": "Anthony Nelson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SLB",
-    "player": "Markees Watts",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LCB",
-    "player": "Jamel Dean",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LCB",
-    "player": "Benjamin Morrison",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LCB",
-    "player": "Roman Parodie",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SS",
-    "player": "Antoine Winfield Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SS",
-    "player": "Christian Izien",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "SS",
-    "player": "JJ Roberts",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "FS",
-    "player": "Tykee Smith",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "FS",
-    "player": "Kaevon Merriweather",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "FS",
-    "player": "Rashad Wisdom",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RCB",
-    "player": "Zyon McCollum",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RCB",
-    "player": "Josh Hayes",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "RCB",
-    "player": "Tyrek Funderburk",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "NB",
-    "player": "Jacob Parrish",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "NB",
-    "player": "Kindle Vildor",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "NB",
-    "player": "JayVian Farr",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "PK",
-    "player": "Chase McLaughlin",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "H",
-    "player": "Riley Dixon",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Tampa Bay Buccaneers",
-    "position": "LS",
-    "player": "Evan Deckers",
-    "rank": 1,
     "drafted": false
   }
 ]

@@ -4,7 +4,7 @@
     "position": "QB",
     "player": "Lamar Jackson",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Baltimore Ravens",
@@ -18,27 +18,27 @@
     "position": "RB",
     "player": "Derrick Henry",
     "rank": 1,
-    "drafted": true
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "KR",
-    "player": "Justice Hill",
-    "rank": 1,
     "drafted": false
   },
   {
     "team": "Baltimore Ravens",
-    "position": "KR",
-    "player": "Keaton Mitchell",
+    "position": "RB",
+    "player": "Justice Hill",
     "rank": 2,
     "drafted": false
   },
   {
     "team": "Baltimore Ravens",
-    "position": "KR",
-    "player": "Rasheen Ali",
+    "position": "RB",
+    "player": "Keaton Mitchell",
     "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Baltimore Ravens",
+    "position": "RB",
+    "player": "Rasheen Ali",
+    "rank": 4,
     "drafted": false
   },
   {
@@ -50,14 +50,14 @@
   },
   {
     "team": "Baltimore Ravens",
-    "position": "PR",
+    "position": "WR",
     "player": "Tylan Wallace",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
     "team": "Baltimore Ravens",
-    "position": "PR",
+    "position": "WR",
     "player": "Dayton Wade",
     "rank": 3,
     "drafted": false
@@ -85,7 +85,7 @@
   },
   {
     "team": "Baltimore Ravens",
-    "position": "PR",
+    "position": "WR",
     "player": "LaJohntay Wester",
     "rank": 2,
     "drafted": false
@@ -109,307 +109,6 @@
     "position": "TE",
     "player": "Charlie Kolar",
     "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "FB",
-    "player": "Patrick Ricard",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LT",
-    "player": "Ronnie Stanley",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LT",
-    "player": "Joseph Noteboom",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LG",
-    "player": "Andrew Vorhees",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LG",
-    "player": "Ben Cleveland",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "C",
-    "player": "Tyler Linderbaum",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "C",
-    "player": "Corey Bullock",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RG",
-    "player": "Daniel Faalele",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RG",
-    "player": "Emery Jones Jr.",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RT",
-    "player": "Roger Rosengarten",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RT",
-    "player": "Carson Vinson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LDE",
-    "player": "Nnamdi Madubuike",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LDE",
-    "player": "Aeneas Peebles",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "NT",
-    "player": "Travis Jones",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "NT",
-    "player": "John Jenkins",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RDE",
-    "player": "Broderick Washington Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "WLB",
-    "player": "Odafe Oweh",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "WLB",
-    "player": "Tavius Robinson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "WLB",
-    "player": "David Ojabo",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LILB",
-    "player": "Roquan Smith",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LILB",
-    "player": "Jay Higgins",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RILB",
-    "player": "Trenton Simpson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RILB",
-    "player": "Jake Hummel",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RILB",
-    "player": "Teddye Buchanan",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SLB",
-    "player": "Kyle Van Noy",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SLB",
-    "player": "Mike Green",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SLB",
-    "player": "Adisa Isaac",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LCB",
-    "player": "Nate Wiggins",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LCB",
-    "player": "Chidobe Awuzie",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LCB",
-    "player": "Keyon Martin",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SS",
-    "player": "Kyle Hamilton",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SS",
-    "player": "Sanoussi Kane",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "SS",
-    "player": "Ar'Darius Washington",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "FS",
-    "player": "Malaki Starks",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "FS",
-    "player": "Reuben Lowery",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RCB",
-    "player": "Jaire Alexander",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RCB",
-    "player": "T.J. Tampa",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "RCB",
-    "player": "Bilhal Kone",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "NB",
-    "player": "Marlon Humphrey",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "NB",
-    "player": "Robert Longerbeam",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "PK",
-    "player": "Tyler Loop",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "H",
-    "player": "Jordan Stout",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Baltimore Ravens",
-    "position": "LS",
-    "player": "Nick Moore",
-    "rank": 1,
     "drafted": false
   }
 ]

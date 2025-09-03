@@ -29,16 +29,16 @@
   },
   {
     "team": "Seattle Seahawks",
-    "position": "KR",
+    "position": "RB",
     "player": "Zach Charbonnet",
     "rank": 2,
     "drafted": false
   },
   {
     "team": "Seattle Seahawks",
-    "position": "KR",
+    "position": "RB",
     "player": "George Holani",
-    "rank": 4,
+    "rank": 3,
     "drafted": false
   },
   {
@@ -53,11 +53,11 @@
     "position": "WR",
     "player": "Jaxon Smith-Njigba",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Seattle Seahawks",
-    "position": "PR",
+    "position": "WR",
     "player": "Jake Bobo",
     "rank": 2,
     "drafted": false
@@ -78,14 +78,14 @@
   },
   {
     "team": "Seattle Seahawks",
-    "position": "KR",
+    "position": "WR",
     "player": "Dareke Young",
-    "rank": 3,
+    "rank": 2,
     "drafted": false
   },
   {
     "team": "Seattle Seahawks",
-    "position": "KR",
+    "position": "WR",
     "player": "Tory Horton",
     "rank": 1,
     "drafted": false
@@ -123,300 +123,6 @@
     "position": "TE",
     "player": "Nick Kallerup",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FB",
-    "player": "Robbie Ouzts",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FB",
-    "player": "Brady Russell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FB",
-    "player": "Wesley Steiner",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LT",
-    "player": "Charles Cross",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LG",
-    "player": "Grey Zabel",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LG",
-    "player": "Bryce Cabeldue",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RG",
-    "player": "Jalen Sundell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "C",
-    "player": "Olu Oluwatimi",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RG",
-    "player": "Anthony Bradford",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RG",
-    "player": "Mason Richman",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RG",
-    "player": "Christian Haynes",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RT",
-    "player": "Abraham Lucas",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RT",
-    "player": "Josh Jones",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LDE",
-    "player": "Jarran Reed",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "NT",
-    "player": "Byron Murphy",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "NT",
-    "player": "Johnathan Hankins",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RDE",
-    "player": "Leonard Williams",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RDE",
-    "player": "Mike Morris",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RDE",
-    "player": "Rylie Mills",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "WLB",
-    "player": "DeMarcus Lawrence",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "WLB",
-    "player": "Derick Hall",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "WLB",
-    "player": "Jared Ivey",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LILB",
-    "player": "Tyrice Knight",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LILB",
-    "player": "Drake Thomas",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RILB",
-    "player": "Ernest Jones",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RILB",
-    "player": "Chazz Surratt",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "SLB",
-    "player": "Boye Mafe",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "SLB",
-    "player": "Uchenna Nwosu",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "SLB",
-    "player": "Connor O'Toole",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LCB",
-    "player": "Riq Woolen",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LCB",
-    "player": "Nehemiah Pritchett",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "SS",
-    "player": "Coby Bryant",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "SS",
-    "player": "Ty Okada",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FS",
-    "player": "Julian Love",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FS",
-    "player": "Nick Emmanwori",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "FS",
-    "player": "AJ Finley",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RCB",
-    "player": "Josh Jobe",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "RCB",
-    "player": "Derion Kendrick",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "NB",
-    "player": "Devon Witherspoon",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "PK",
-    "player": "Jason Myers",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "H",
-    "player": "Michael Dickson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Seattle Seahawks",
-    "position": "LS",
-    "player": "Chris Stoll",
-    "rank": 1,
     "drafted": false
   }
 ]

@@ -22,14 +22,14 @@
   },
   {
     "team": "Carolina Panthers",
-    "position": "KR",
+    "position": "RB",
     "player": "Rico Dowdle",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
     "team": "Carolina Panthers",
-    "position": "KR",
+    "position": "RB",
     "player": "Trevor Etienne",
     "rank": 3,
     "drafted": false
@@ -50,7 +50,7 @@
   },
   {
     "team": "Carolina Panthers",
-    "position": "KR",
+    "position": "WR",
     "player": "David Moore",
     "rank": 2,
     "drafted": false
@@ -71,9 +71,9 @@
   },
   {
     "team": "Carolina Panthers",
-    "position": "KR",
+    "position": "WR",
     "player": "Jimmy Horn Jr.",
-    "rank": 4,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -116,286 +116,6 @@
     "position": "TE",
     "player": "James Mitchell",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LT",
-    "player": "Ikem Ekwonu",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LT",
-    "player": "Brady Christensen",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LG",
-    "player": "Damien Lewis",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LG",
-    "player": "Chandler Zavala",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "C",
-    "player": "Austin Corbett",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "C",
-    "player": "Cade Mays",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RG",
-    "player": "Robert Hunt",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RG",
-    "player": "Ja'Tyre Carter",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RT",
-    "player": "Taylor Moton",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RT",
-    "player": "Yosh Nijman",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LDE",
-    "player": "A'Shawn Robinson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LDE",
-    "player": "Tershawn Wharton",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LDE",
-    "player": "Popo Aumavae",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "NT",
-    "player": "Bobby Brown",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "NT",
-    "player": "Cam Jackson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RDE",
-    "player": "Derrick Brown",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RDE",
-    "player": "LaBryan Ray",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "WLB",
-    "player": "Patrick Jones",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "WLB",
-    "player": "Princely Umanmielen",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "WLB",
-    "player": "Thomas Incoom",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LILB",
-    "player": "Christian Rozeboom",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RILB",
-    "player": "Trevin Wallace",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RILB",
-    "player": "Claudin Cherelus",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RILB",
-    "player": "Bam Martin-Scott",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "SLB",
-    "player": "D.J. Wonnum",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "SLB",
-    "player": "Nic Scourton",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "SLB",
-    "player": "DJ Johnson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LCB",
-    "player": "Mike Jackson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LCB",
-    "player": "Akayleb Evans",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LCB",
-    "player": "Damarri Mathis",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "SS",
-    "player": "Tre'von Moehrig",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "SS",
-    "player": "Demani Richardson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "FS",
-    "player": "Nick Scott",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "FS",
-    "player": "Lathan Ransom",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RCB",
-    "player": "Jaycee Horn",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "RCB",
-    "player": "Corey Thornton",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "NB",
-    "player": "Chau Smith-Wade",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "PK",
-    "player": "Ryan Fitzgerald",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "H",
-    "player": "Sam Martin",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Carolina Panthers",
-    "position": "LS",
-    "player": "JJ Jansen",
-    "rank": 1,
     "drafted": false
   }
 ]

@@ -22,10 +22,10 @@
   },
   {
     "team": "Las Vegas Raiders",
-    "position": "PR",
+    "position": "RB",
     "player": "Ashton Jeanty",
-    "rank": 2,
-    "drafted": true
+    "rank": 1,
+    "drafted": false
   },
   {
     "team": "Las Vegas Raiders",
@@ -43,9 +43,9 @@
   },
   {
     "team": "Las Vegas Raiders",
-    "position": "KR",
+    "position": "RB",
     "player": "Dylan Laube",
-    "rank": 2,
+    "rank": 4,
     "drafted": false
   },
   {
@@ -78,7 +78,7 @@
   },
   {
     "team": "Las Vegas Raiders",
-    "position": "KR",
+    "position": "WR",
     "player": "Tre Tucker",
     "rank": 1,
     "drafted": false
@@ -88,7 +88,7 @@
     "position": "TE",
     "player": "Brock Bowers",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Las Vegas Raiders",
@@ -102,279 +102,6 @@
     "position": "TE",
     "player": "Ian Thomas",
     "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LT",
-    "player": "Kolton Miller",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LT",
-    "player": "Charles Grant",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LG",
-    "player": "Dylan Parham",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LG",
-    "player": "Caleb Rogers",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "C",
-    "player": "Jordan Meredith",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "C",
-    "player": "Will Putnam",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RG",
-    "player": "Jackson Powers-Johnson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RG",
-    "player": "Alex Cappa",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RT",
-    "player": "DJ Glaze",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RT",
-    "player": "Stone Forsythe",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LDE",
-    "player": "Maxx Crosby",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LDE",
-    "player": "Tyree Wilson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LDT",
-    "player": "Jonah Laulu",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LDT",
-    "player": "JJ Pegues",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDT",
-    "player": "Adam Butler",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDT",
-    "player": "Leki Fotu",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDT",
-    "player": "Thomas Booker",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDE",
-    "player": "Malcolm Koonce",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDE",
-    "player": "Charles Snowden",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RDE",
-    "player": "Tonka Hemingway",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "WLB",
-    "player": "Germaine Pratt",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RCB",
-    "player": "Jamal Adams",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "MLB",
-    "player": "Elandon Roberts",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "MLB",
-    "player": "Tommy Eichenberg",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "MLB",
-    "player": "Cody Lindenberg",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "SLB",
-    "player": "Devin White",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "SLB",
-    "player": "Brennan Jackson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LCB",
-    "player": "Darien Porter",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LCB",
-    "player": "Decamerion Richardson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "SS",
-    "player": "Jeremy Chinn",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "SS",
-    "player": "Tristin McCollum",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "SS",
-    "player": "Lonnie Johnson Jr.",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "FS",
-    "player": "Isaiah Pola-Mao",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "RCB",
-    "player": "Eric Stokes",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "NB",
-    "player": "Darnay Holmes",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "NB",
-    "player": "Kyu Blu Kelly",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "PK",
-    "player": "Daniel Carlson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "H",
-    "player": "AJ Cole",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Las Vegas Raiders",
-    "position": "LS",
-    "player": "Jacob Bobenmoyer",
-    "rank": 1,
     "drafted": false
   }
 ]

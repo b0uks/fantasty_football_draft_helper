@@ -29,9 +29,9 @@
   },
   {
     "team": "Houston Texans",
-    "position": "KR",
+    "position": "RB",
     "player": "Dameon Pierce",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -43,7 +43,7 @@
   },
   {
     "team": "Houston Texans",
-    "position": "KR",
+    "position": "RB",
     "player": "Woody Marks",
     "rank": 4,
     "drafted": false
@@ -53,27 +53,27 @@
     "position": "WR",
     "player": "Nico Collins",
     "rank": 1,
-    "drafted": true
-  },
-  {
-    "team": "Houston Texans",
-    "position": "KR",
-    "player": "Jaylin Noel",
-    "rank": 3,
     "drafted": false
   },
   {
     "team": "Houston Texans",
-    "position": "KR",
-    "player": "Braxton Berrios",
+    "position": "WR",
+    "player": "Jaylin Noel",
     "rank": 2,
     "drafted": false
   },
   {
     "team": "Houston Texans",
-    "position": "PR",
-    "player": "Christian Kirk",
+    "position": "WR",
+    "player": "Braxton Berrios",
     "rank": 3,
+    "drafted": false
+  },
+  {
+    "team": "Houston Texans",
+    "position": "WR",
+    "player": "Christian Kirk",
+    "rank": 1,
     "drafted": false
   },
   {
@@ -137,307 +137,6 @@
     "position": "TE",
     "player": "Irv Smith Jr.",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LT",
-    "player": "Cam Robinson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LT",
-    "player": "Austin Deculus",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LG",
-    "player": "Laken Tomlinson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LG",
-    "player": "Juice Scruggs",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "C",
-    "player": "Jarrett Patterson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "C",
-    "player": "Jake Andrews",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RG",
-    "player": "Tytus Howard",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RG",
-    "player": "Ed Ingram",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RT",
-    "player": "Aireontae Ersery",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RT",
-    "player": "Blake Fisher",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDE",
-    "player": "Will Anderson Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDE",
-    "player": "Darrell Taylor",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDE",
-    "player": "Denico Autry",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDT",
-    "player": "Mario Edwards Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDT",
-    "player": "Tommy Togiai",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LDT",
-    "player": "Kyonte Hamilton",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDT",
-    "player": "Sheldon Rankins",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDT",
-    "player": "Tim Settle Jr.",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDT",
-    "player": "Folorunso Fatukasi",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDT",
-    "player": "Kurt Hinish",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDE",
-    "player": "Danielle Hunter",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDE",
-    "player": "Derek Barnett",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RDE",
-    "player": "Dylan Horton",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "WLB",
-    "player": "Henry To'oTo'o",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "WLB",
-    "player": "Jake Hansen",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "WLB",
-    "player": "Jamal Hill",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "MLB",
-    "player": "Azeez Al-Shaair",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "SLB",
-    "player": "Christian Harris",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "SLB",
-    "player": "E.J. Speed",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LCB",
-    "player": "Derek Stingley Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LCB",
-    "player": "Tremon Smith",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "SS",
-    "player": "Calen Bullock",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "SS",
-    "player": "Jaylen Reed",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "FS",
-    "player": "C.J. Gardner-Johnson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "FS",
-    "player": "M.J. Stewart",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "FS",
-    "player": "Jimmie Ward",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RCB",
-    "player": "Kamari Lassiter",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "RCB",
-    "player": "Jaylin Smith",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "NB",
-    "player": "Jalen Pitre",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "NB",
-    "player": "Alijah Huzzie",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "PK",
-    "player": "Ka'imi Fairbairn",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "H",
-    "player": "Tommy Townsend",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Houston Texans",
-    "position": "LS",
-    "player": "Austin Brinkman",
-    "rank": 1,
     "drafted": false
   }
 ]

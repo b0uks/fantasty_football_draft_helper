@@ -36,9 +36,9 @@
   },
   {
     "team": "Minnesota Vikings",
-    "position": "KR",
+    "position": "RB",
     "player": "Ty Chandler",
-    "rank": 2,
+    "rank": 3,
     "drafted": false
   },
   {
@@ -53,7 +53,7 @@
     "position": "WR",
     "player": "Justin Jefferson",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Minnesota Vikings",
@@ -78,9 +78,9 @@
   },
   {
     "team": "Minnesota Vikings",
-    "position": "KR",
+    "position": "WR",
     "player": "Tai Felton",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -92,9 +92,9 @@
   },
   {
     "team": "Minnesota Vikings",
-    "position": "PR",
+    "position": "WR",
     "player": "Myles Price",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -116,307 +116,6 @@
     "position": "TE",
     "player": "Gavin Bartholomew",
     "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "FB",
-    "player": "C.J. Ham",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LT",
-    "player": "Christian Darrisaw",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LT",
-    "player": "Justin Skule",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LG",
-    "player": "Donovan Jackson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LG",
-    "player": "Blake Brandel",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LG",
-    "player": "Joe Huber",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "C",
-    "player": "Ryan Kelly",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "C",
-    "player": "Michael Jurgens",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "C",
-    "player": "Zeke Correll",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RG",
-    "player": "Will Fries",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RT",
-    "player": "Brian O'Neill",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RT",
-    "player": "Walter Rouse",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RT",
-    "player": "Matt Nelson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LDE",
-    "player": "Jonathan Allen",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LDE",
-    "player": "Levi Drake Rodriguez",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "NT",
-    "player": "Jalen Redmond",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "NT",
-    "player": "Alex Williams",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RDE",
-    "player": "Javon Hargrave",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RDE",
-    "player": "Tyrion Ingram-Dawkins",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RDE",
-    "player": "Elijah Williams",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "WLB",
-    "player": "Jonathan Greenard",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "WLB",
-    "player": "Tyler Batty",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LILB",
-    "player": "Blake Cashman",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LILB",
-    "player": "Eric Wilson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LILB",
-    "player": "Austin Keys",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RILB",
-    "player": "Ivan Pace Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RILB",
-    "player": "Kobe King",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SLB",
-    "player": "Andrew Van Ginkel",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SLB",
-    "player": "Dallas Turner",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SLB",
-    "player": "Bo Richter",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SLB",
-    "player": "Chaz Chambliss",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LCB",
-    "player": "Isaiah Rodgers",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LCB",
-    "player": "Jeff Okudah",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SS",
-    "player": "Joshua Metellus",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "SS",
-    "player": "Theo Jackson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "FS",
-    "player": "Harrison Smith",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "FS",
-    "player": "Jay Ward",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RCB",
-    "player": "Byron Murphy Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "RCB",
-    "player": "Dwight McGlothern",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "NB",
-    "player": "Tavierre Thomas",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "PK",
-    "player": "Will Reichard",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "H",
-    "player": "Ryan Wright",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Minnesota Vikings",
-    "position": "LS",
-    "player": "Andrew DePaola",
-    "rank": 1,
     "drafted": false
   }
 ]

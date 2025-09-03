@@ -4,7 +4,7 @@
     "position": "QB",
     "player": "Joe Burrow",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Cincinnati Bengals",
@@ -18,7 +18,7 @@
     "position": "RB",
     "player": "Chase Brown",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Cincinnati Bengals",
@@ -39,11 +39,11 @@
     "position": "WR",
     "player": "Ja'Marr Chase",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Cincinnati Bengals",
-    "position": "KR",
+    "position": "WR",
     "player": "Jermaine Burton",
     "rank": 2,
     "drafted": false
@@ -53,13 +53,13 @@
     "position": "WR",
     "player": "Tee Higgins",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Cincinnati Bengals",
-    "position": "KR",
+    "position": "WR",
     "player": "Charlie Jones",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -102,293 +102,6 @@
     "position": "TE",
     "player": "Tanner Hudson",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LT",
-    "player": "Orlando Brown Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LG",
-    "player": "Dylan Fairchild",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LG",
-    "player": "Dalton Risner",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LG",
-    "player": "Cordell Volson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "C",
-    "player": "Ted Karras",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "C",
-    "player": "Matt Lee",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RG",
-    "player": "Lucas Patrick",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RG",
-    "player": "Cody Ford",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RT",
-    "player": "Amarius Mims",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RT",
-    "player": "Jalen Rivers",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RT",
-    "player": "Caleb Etienne",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LDE",
-    "player": "Myles Murphy",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LDE",
-    "player": "Shemar Stewart",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LDE",
-    "player": "Cedric Johnson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LDT",
-    "player": "T.J. Slaton Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LDT",
-    "player": "McKinnley Jackson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDT",
-    "player": "B.J. Hill",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDT",
-    "player": "Kris Jenkins Jr.",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDT",
-    "player": "Howard Cross",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDE",
-    "player": "Trey Hendrickson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDE",
-    "player": "Joseph Ossai",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RDE",
-    "player": "Cam Sample",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "WLB",
-    "player": "Demetrius Knight Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "WLB",
-    "player": "Barrett Carter",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "MLB",
-    "player": "Logan Wilson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "SLB",
-    "player": "Oren Burks",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "SLB",
-    "player": "Shaka Heyward",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LCB",
-    "player": "DJ Turner II",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LCB",
-    "player": "DJ Ivey",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "SS",
-    "player": "Jordan Battle",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "SS",
-    "player": "PJ Jules",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "SS",
-    "player": "Daijahn Anthony",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "FS",
-    "player": "Geno Stone",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "FS",
-    "player": "Tycen Anderson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RCB",
-    "player": "Cam Taylor-Britt",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "RCB",
-    "player": "Marco Wilson",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "NB",
-    "player": "Dax Hill",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "NB",
-    "player": "Josh Newton",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "PK",
-    "player": "Evan McPherson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "H",
-    "player": "Ryan Rehkow",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Cincinnati Bengals",
-    "position": "LS",
-    "player": "William Wagner",
-    "rank": 1,
     "drafted": false
   }
 ]

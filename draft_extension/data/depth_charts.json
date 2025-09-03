@@ -1,0 +1,3797 @@
+{
+  "kansas_city_chiefs": [
+    {
+      "team": "Kansas City Chiefs",
+      "position": "QB",
+      "player": "Patrick Mahomes",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "QB",
+      "player": "Gardner Minshew",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "RB",
+      "player": "Isiah Pacheco",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "RB",
+      "player": "Kareem Hunt",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "RB",
+      "player": "Elijah Mitchell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "RB",
+      "player": "Brashard Smith",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Xavier Worthy",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Jalen Royals",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Nikko Remigio",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Hollywood Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Tyquan Thornton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Rashee Rice SUSP",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "JuJu Smith-Schuster",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "WR",
+      "player": "Jason Brownlee",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "TE",
+      "player": "Travis Kelce",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "TE",
+      "player": "Noah Gray",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "TE",
+      "player": "Jared Wiley",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Kansas City Chiefs",
+      "position": "TE",
+      "player": "Robert Tonyan",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "washington_commanders": [
+    {
+      "team": "Washington Commanders",
+      "position": "QB",
+      "player": "Jayden Daniels",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "QB",
+      "player": "Marcus Mariota",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "QB",
+      "player": "Josh Johnson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "RB",
+      "player": "Austin Ekeler",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "RB",
+      "player": "Jacory Croskey-Merritt",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "RB",
+      "player": "Jeremy McNichols",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "RB",
+      "player": "Chris Rodriguez Jr.",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "WR",
+      "player": "Terry McLaurin",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "WR",
+      "player": "Luke McCaffrey",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "WR",
+      "player": "Deebo Samuel",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "WR",
+      "player": "Jaylin Lane",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "WR",
+      "player": "Noah Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "TE",
+      "player": "Zach Ertz",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "TE",
+      "player": "John Bates",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "TE",
+      "player": "Ben Sinnott",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Washington Commanders",
+      "position": "TE",
+      "player": "Colson Yankoff",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "chicago_bears": [
+    {
+      "team": "Chicago Bears",
+      "position": "QB",
+      "player": "Caleb Williams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "QB",
+      "player": "Tyson Bagent",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "QB",
+      "player": "Case Keenum",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "RB",
+      "player": "D'Andre Swift",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "RB",
+      "player": "Roschon Johnson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "RB",
+      "player": "Kyle Monangai",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "RB",
+      "player": "Travis Homer",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "DJ Moore",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "Olamide Zaccheaus",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "Rome Odunze",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "Jahdae Walker",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "Luther Burden",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "WR",
+      "player": "Devin Duvernay",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "TE",
+      "player": "Colston Loveland",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "TE",
+      "player": "Cole Kmet",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Chicago Bears",
+      "position": "TE",
+      "player": "Durham Smythe",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "houston_texans": [
+    {
+      "team": "Houston Texans",
+      "position": "QB",
+      "player": "C.J. Stroud",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "QB",
+      "player": "Davis Mills",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "QB",
+      "player": "Graham Mertz",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "RB",
+      "player": "Nick Chubb",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "RB",
+      "player": "Dameon Pierce",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "RB",
+      "player": "Dare Ogunbowale",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "RB",
+      "player": "Woody Marks",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Nico Collins",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Jaylin Noel",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Braxton Berrios",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Christian Kirk",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Xavier Hutchinson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Tank Dell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Jayden Higgins",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Justin Watson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "WR",
+      "player": "Juwann Winfree",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "TE",
+      "player": "Dalton Schultz",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "TE",
+      "player": "Cade Stover",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "TE",
+      "player": "Brevin Jordan",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Houston Texans",
+      "position": "TE",
+      "player": "Irv Smith Jr.",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "jacksonville_jaguars": [
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "QB",
+      "player": "Trevor Lawrence",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "QB",
+      "player": "Nick Mullens",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "RB",
+      "player": "Travis Etienne Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "RB",
+      "player": "Tank Bigsby",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "RB",
+      "player": "Bhayshul Tuten",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "RB",
+      "player": "LeQuint Allen Jr.",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Brian Thomas Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Parker Washington",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Travis Hunter",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Tim Patrick",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Dyami Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "WR",
+      "player": "Joshua Cephus",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "TE",
+      "player": "Brenton Strange",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "TE",
+      "player": "Hunter Long",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Jacksonville Jaguars",
+      "position": "TE",
+      "player": "Johnny Mundt",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "baltimore_ravens": [
+    {
+      "team": "Baltimore Ravens",
+      "position": "QB",
+      "player": "Lamar Jackson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "QB",
+      "player": "Cooper Rush",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "RB",
+      "player": "Derrick Henry",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "RB",
+      "player": "Justice Hill",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "RB",
+      "player": "Keaton Mitchell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "RB",
+      "player": "Rasheen Ali",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "Zay Flowers",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "Tylan Wallace",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "Dayton Wade",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "Rashod Bateman",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "Devontez Walker",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "DeAndre Hopkins",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "WR",
+      "player": "LaJohntay Wester",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "TE",
+      "player": "Mark Andrews",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "TE",
+      "player": "Isaiah Likely",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Baltimore Ravens",
+      "position": "TE",
+      "player": "Charlie Kolar",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "indianapolis_colts": [
+    {
+      "team": "Indianapolis Colts",
+      "position": "QB",
+      "player": "Daniel Jones",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "QB",
+      "player": "Anthony Richardson Sr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "QB",
+      "player": "Riley Leonard",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "RB",
+      "player": "Jonathan Taylor",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "RB",
+      "player": "Tyler Goodson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "RB",
+      "player": "DJ Giddens",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "RB",
+      "player": "Salvon Ahmed",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Michael Pittman Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Adonai Mitchell",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "D.J. Montgomery",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Josh Downs",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Ashton Dulin",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Alec Pierce",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "WR",
+      "player": "Anthony Gould",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "TE",
+      "player": "Tyler Warren",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "TE",
+      "player": "Mo Alie-Cox",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "TE",
+      "player": "Drew Ogletree",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Indianapolis Colts",
+      "position": "TE",
+      "player": "Will Mallory",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "san_francisco_49ers": [
+    {
+      "team": "San Francisco 49ers",
+      "position": "QB",
+      "player": "Brock Purdy",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "QB",
+      "player": "Mac Jones",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "QB",
+      "player": "Kurtis Rourke",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "QB",
+      "player": "Carter Bradley",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "RB",
+      "player": "Christian McCaffrey",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "RB",
+      "player": "Brian Robinson Jr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "RB",
+      "player": "Isaac Guerendo",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "RB",
+      "player": "Jordan James",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Jauan Jennings",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Skyy Moore",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Brandon Aiyuk",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Ricky Pearsall",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Jordan Watkins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Jacob Cowing",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Russell Gage Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Demarcus Robinson SUSP",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "WR",
+      "player": "Trent Taylor",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "TE",
+      "player": "George Kittle",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "TE",
+      "player": "Luke Farrell",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "San Francisco 49ers",
+      "position": "TE",
+      "player": "Jake Tonges",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "buffalo_bills": [
+    {
+      "team": "Buffalo Bills",
+      "position": "QB",
+      "player": "Josh Allen",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "QB",
+      "player": "Mitchell Trubisky",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "RB",
+      "player": "James Cook",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "RB",
+      "player": "Ray Davis",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "RB",
+      "player": "Ty Johnson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Khalil Shakir",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Elijah Moore",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Keon Coleman",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Curtis Samuel",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Joshua Palmer",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "WR",
+      "player": "Tyrell Shavers",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "TE",
+      "player": "Dalton Kincaid",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "TE",
+      "player": "Dawson Knox",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Buffalo Bills",
+      "position": "TE",
+      "player": "Jackson Hawes",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "arizona_cardinals": [
+    {
+      "team": "Arizona Cardinals",
+      "position": "QB",
+      "player": "Kyler Murray",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "QB",
+      "player": "Jacoby Brissett",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "RB",
+      "player": "James Conner",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "RB",
+      "player": "Trey Benson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "RB",
+      "player": "Emari Demercado",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "RB",
+      "player": "Bam Knight",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Marvin Harrison Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Greg Dortch",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Michael Wilson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Xavier Weaver",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Zay Jones",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "WR",
+      "player": "Trishton Jackson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "TE",
+      "player": "Trey McBride",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "TE",
+      "player": "Elijah Higgins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "TE",
+      "player": "Tip Reiman",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Arizona Cardinals",
+      "position": "TE",
+      "player": "Travis Vokolek",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "las_vegas_raiders": [
+    {
+      "team": "Las Vegas Raiders",
+      "position": "QB",
+      "player": "Geno Smith",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "QB",
+      "player": "Kenny Pickett",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "QB",
+      "player": "Aidan O'Connell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "RB",
+      "player": "Ashton Jeanty",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "RB",
+      "player": "Raheem Mostert",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "RB",
+      "player": "Zamir White",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "RB",
+      "player": "Dylan Laube",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "WR",
+      "player": "Jakobi Meyers",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "WR",
+      "player": "Dont'e Thornton Jr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "WR",
+      "player": "Amari Cooper",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "WR",
+      "player": "Jack Bech",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "WR",
+      "player": "Tre Tucker",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "TE",
+      "player": "Brock Bowers",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "TE",
+      "player": "Michael Mayer",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Las Vegas Raiders",
+      "position": "TE",
+      "player": "Ian Thomas",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "new_orleans_saints": [
+    {
+      "team": "New Orleans Saints",
+      "position": "QB",
+      "player": "Spencer Rattler",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "QB",
+      "player": "Tyler Shough",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "RB",
+      "player": "Alvin Kamara",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "RB",
+      "player": "Kendre Miller",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "RB",
+      "player": "Devin Neal",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "RB",
+      "player": "Velus Jones Jr.",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Chris Olave",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Devaughn Vele",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Bub Means",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Rashid Shaheed",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Trey Palmer",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Brandin Cooks",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "WR",
+      "player": "Mason Tipton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "TE",
+      "player": "Juwan Johnson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "TE",
+      "player": "Moliki Matavao",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "TE",
+      "player": "Taysom Hill",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New Orleans Saints",
+      "position": "TE",
+      "player": "Foster Moreau",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "green_bay_packers": [
+    {
+      "team": "Green Bay Packers",
+      "position": "QB",
+      "player": "Jordan Love",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "QB",
+      "player": "Malik Willis",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "RB",
+      "player": "Josh Jacobs",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "RB",
+      "player": "Emanuel Wilson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "RB",
+      "player": "Chris Brooks",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "RB",
+      "player": "MarShawn Lloyd",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Jayden Reed",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Dontayvion Wicks",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Christian Watson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Matthew Golden",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Savion Williams",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Romeo Doubs",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "WR",
+      "player": "Malik Heath",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "TE",
+      "player": "Tucker Kraft",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "TE",
+      "player": "Luke Musgrave",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "TE",
+      "player": "Ben Sims",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Green Bay Packers",
+      "position": "TE",
+      "player": "John FitzPatrick",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "philadelphia_eagles": [
+    {
+      "team": "Philadelphia Eagles",
+      "position": "QB",
+      "player": "Jalen Hurts",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "QB",
+      "player": "Tanner McKee",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "QB",
+      "player": "Sam Howell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "RB",
+      "player": "Saquon Barkley",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "RB",
+      "player": "Will Shipley",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "RB",
+      "player": "AJ Dillon",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "A.J. Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "John Metchie",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "DeVonta Smith",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "Darius Cooper",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "Jahan Dotson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "WR",
+      "player": "Johnny Wilson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "TE",
+      "player": "Dallas Goedert",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "TE",
+      "player": "Grant Calcaterra",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Philadelphia Eagles",
+      "position": "TE",
+      "player": "Kylen Granson",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "atlanta_falcons": [
+    {
+      "team": "Atlanta Falcons",
+      "position": "QB",
+      "player": "Michael Penix Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "QB",
+      "player": "Kirk Cousins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "QB",
+      "player": "Emory Jones",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "RB",
+      "player": "Bijan Robinson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "RB",
+      "player": "Tyler Allgeier",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "RB",
+      "player": "Nathan Carter",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "Drake London",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "KhaDarel Hodge",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "Jamal Agnew",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "Darnell Mooney",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "Casey Washington",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "Ray-Ray McCloud",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "WR",
+      "player": "David Sills",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "TE",
+      "player": "Kyle Pitts Sr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "TE",
+      "player": "Charlie Woerner",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "TE",
+      "player": "Teagan Quitoriano",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Atlanta Falcons",
+      "position": "TE",
+      "player": "Feleipe Franks",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "denver_broncos": [
+    {
+      "team": "Denver Broncos",
+      "position": "QB",
+      "player": "Bo Nix",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "QB",
+      "player": "Jarrett Stidham",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "RB",
+      "player": "J.K. Dobbins",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "RB",
+      "player": "RJ Harvey",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "RB",
+      "player": "Jaleel McLaughlin",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "RB",
+      "player": "Tyler Badie",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "WR",
+      "player": "Courtland Sutton",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "WR",
+      "player": "Pat Bryant",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "WR",
+      "player": "Marvin Mims Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "WR",
+      "player": "Trent Sherfield Sr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "WR",
+      "player": "Troy Franklin",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "TE",
+      "player": "Evan Engram",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "TE",
+      "player": "Adam Trautman",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "TE",
+      "player": "Nate Adkins",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Denver Broncos",
+      "position": "TE",
+      "player": "Lucas Krull",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "cincinnati_bengals": [
+    {
+      "team": "Cincinnati Bengals",
+      "position": "QB",
+      "player": "Joe Burrow",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "QB",
+      "player": "Jake Browning",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "RB",
+      "player": "Chase Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "RB",
+      "player": "Samaje Perine",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "RB",
+      "player": "Tahj Brooks",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Ja'Marr Chase",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Jermaine Burton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Tee Higgins",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Charlie Jones",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Andrei Iosivas",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "WR",
+      "player": "Mitchell Tinsley",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "TE",
+      "player": "Mike Gesicki",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "TE",
+      "player": "Noah Fant",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "TE",
+      "player": "Drew Sample",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cincinnati Bengals",
+      "position": "TE",
+      "player": "Tanner Hudson",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "new_york_jets": [
+    {
+      "team": "New York Jets",
+      "position": "QB",
+      "player": "Justin Fields",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "QB",
+      "player": "Tyrod Taylor",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "RB",
+      "player": "Breece Hall",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "RB",
+      "player": "Braelon Allen",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "RB",
+      "player": "Isaiah Davis",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "RB",
+      "player": "Kene Nwangwu",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Garrett Wilson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Xavier Gipson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Josh Reynolds",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Arian Smith",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Allen Lazard",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "WR",
+      "player": "Irvin Charles",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "TE",
+      "player": "Mason Taylor",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "TE",
+      "player": "Jeremy Ruckert",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "TE",
+      "player": "Stone Smartt",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Jets",
+      "position": "TE",
+      "player": "Jelani Woods",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "new_york_giants": [
+    {
+      "team": "New York Giants",
+      "position": "QB",
+      "player": "Russell Wilson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "QB",
+      "player": "Jaxson Dart",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "QB",
+      "player": "Jameis Winston",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "RB",
+      "player": "Tyrone Tracy Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "RB",
+      "player": "Devin Singletary",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "RB",
+      "player": "Cam Skattebo",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "RB",
+      "player": "Eric Gray",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Malik Nabers",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Jalin Hyatt",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Bryce Ford-Wheaton",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Wan'Dale Robinson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Beaux Collins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Da'Quan Felton",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Darius Slayton",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "WR",
+      "player": "Gunner Olszewski",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "TE",
+      "player": "Theo Johnson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "TE",
+      "player": "Daniel Bellinger",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "TE",
+      "player": "Chris Manhertz",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New York Giants",
+      "position": "TE",
+      "player": "Thomas Fidone",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "tampa_bay_buccaneers": [
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "QB",
+      "player": "Baker Mayfield",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "QB",
+      "player": "Teddy Bridgewater",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "RB",
+      "player": "Bucky Irving",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "RB",
+      "player": "Rachaad White",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "RB",
+      "player": "Sean Tucker",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "RB",
+      "player": "Josh Williams",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Mike Evans",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Tez Johnson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Ryan Miller",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Chris Godwin Jr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Sterling Shepard",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Jalen McMillan",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Emeka Egbuka",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Kameron Johnson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "WR",
+      "player": "Jaden Smith",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "TE",
+      "player": "Cade Otton",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "TE",
+      "player": "Payne Durham",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "TE",
+      "player": "Ko Kieft",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tampa Bay Buccaneers",
+      "position": "TE",
+      "player": "Devin Culp",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "miami_dolphins": [
+    {
+      "team": "Miami Dolphins",
+      "position": "QB",
+      "player": "Tua Tagovailoa",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "QB",
+      "player": "Zach Wilson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "QB",
+      "player": "Quinn Ewers",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "RB",
+      "player": "De'Von Achane",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "RB",
+      "player": "Jaylen Wright",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "RB",
+      "player": "Ollie Gordon",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "RB",
+      "player": "Alexander Mattison",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Tyreek Hill",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Nick Westbrook-Ikhine",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Jaylen Waddle",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Dee Eskridge",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Malik Washington",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "WR",
+      "player": "Tahj Washington",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "TE",
+      "player": "Darren Waller",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "TE",
+      "player": "Julian Hill",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "TE",
+      "player": "Tanner Conner",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Miami Dolphins",
+      "position": "TE",
+      "player": "Jalin Conyers",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "minnesota_vikings": [
+    {
+      "team": "Minnesota Vikings",
+      "position": "QB",
+      "player": "J.J. McCarthy",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "QB",
+      "player": "Carson Wentz",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "QB",
+      "player": "Max Brosmer",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "RB",
+      "player": "Aaron Jones Sr.",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "RB",
+      "player": "Jordan Mason",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "RB",
+      "player": "Ty Chandler",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "RB",
+      "player": "Zavier Scott",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Justin Jefferson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Jalen Nailor",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Rondale Moore",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Jordan Addison SUSP",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Tai Felton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Adam Thielen",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "WR",
+      "player": "Myles Price",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "TE",
+      "player": "T.J. Hockenson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "TE",
+      "player": "Josh Oliver",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Minnesota Vikings",
+      "position": "TE",
+      "player": "Gavin Bartholomew",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "tennessee_titans": [
+    {
+      "team": "Tennessee Titans",
+      "position": "QB",
+      "player": "Cam Ward",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "QB",
+      "player": "Brandon Allen",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "QB",
+      "player": "Will Levis",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "RB",
+      "player": "Tony Pollard",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "RB",
+      "player": "Julius Chestnut",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "RB",
+      "player": "Kalel Mullings",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "RB",
+      "player": "Tyjae Spears",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Calvin Ridley",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Elic Ayomanor",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Treylon Burks",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Tyler Lockett",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Chimere Dike",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Van Jefferson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "WR",
+      "player": "Bryce Oliver",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "TE",
+      "player": "Chig Okonkwo",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "TE",
+      "player": "Gunnar Helm",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Tennessee Titans",
+      "position": "TE",
+      "player": "David Martin-Robinson",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "seattle_seahawks": [
+    {
+      "team": "Seattle Seahawks",
+      "position": "QB",
+      "player": "Sam Darnold",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "QB",
+      "player": "Drew Lock",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "QB",
+      "player": "Jalen Milroe",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "RB",
+      "player": "Kenneth Walker",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "RB",
+      "player": "Zach Charbonnet",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "RB",
+      "player": "George Holani",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "RB",
+      "player": "Kenny McIntosh",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Jaxon Smith-Njigba",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Jake Bobo",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "John Rhys Plumlee",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Cooper Kupp",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Dareke Young",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Tory Horton",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "WR",
+      "player": "Cody White",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "TE",
+      "player": "AJ Barner",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "TE",
+      "player": "Elijah Arroyo",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "TE",
+      "player": "Eric Saubert",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Seattle Seahawks",
+      "position": "TE",
+      "player": "Nick Kallerup",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "los_angeles_chargers": [
+    {
+      "team": "Los Angeles Chargers",
+      "position": "QB",
+      "player": "Justin Herbert",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "QB",
+      "player": "Trey Lance",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "RB",
+      "player": "Omarion Hampton",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "RB",
+      "player": "Najee Harris",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "RB",
+      "player": "Hassan Haskins",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "Ladd McConkey",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "Tre' Harris",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "Quentin Johnston",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "KeAndre Lambert-Smith",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "Keenan Allen",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "WR",
+      "player": "Derius Davis",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "TE",
+      "player": "Will Dissly",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "TE",
+      "player": "Tyler Conklin",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "TE",
+      "player": "Oronde Gadsden",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Chargers",
+      "position": "TE",
+      "player": "Tucker Fisk",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "dallas_cowboys": [
+    {
+      "team": "Dallas Cowboys",
+      "position": "QB",
+      "player": "Dak Prescott",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "QB",
+      "player": "Joe Milton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "RB",
+      "player": "Javonte Williams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "RB",
+      "player": "Jaydon Blue",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "RB",
+      "player": "Miles Sanders",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "RB",
+      "player": "Phil Mafah",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "WR",
+      "player": "CeeDee Lamb",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "WR",
+      "player": "KaVontae Turpin",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "WR",
+      "player": "George Pickens",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "WR",
+      "player": "Jonathan Mingo",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "WR",
+      "player": "Jalen Tolbert",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "TE",
+      "player": "Jake Ferguson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "TE",
+      "player": "Luke Schoonmaker",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "TE",
+      "player": "Brevyn Spann-Ford",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Dallas Cowboys",
+      "position": "TE",
+      "player": "John Stephens Jr.",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "carolina_panthers": [
+    {
+      "team": "Carolina Panthers",
+      "position": "QB",
+      "player": "Bryce Young",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "QB",
+      "player": "Andy Dalton",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "RB",
+      "player": "Chuba Hubbard",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "RB",
+      "player": "Rico Dowdle",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "RB",
+      "player": "Trevor Etienne",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "RB",
+      "player": "Jonathon Brooks",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Tetairoa McMillan",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "David Moore",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Dalevon Campbell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Xavier Legette",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Jimmy Horn Jr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Jalen Coker",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "WR",
+      "player": "Brycen Tremayne",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "TE",
+      "player": "Ja'Tavion Sanders",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "TE",
+      "player": "Tommy Tremble",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "TE",
+      "player": "Mitchell Evans",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Carolina Panthers",
+      "position": "TE",
+      "player": "James Mitchell",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "new_england_patriots": [
+    {
+      "team": "New England Patriots",
+      "position": "QB",
+      "player": "Drake Maye",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "QB",
+      "player": "Joshua Dobbs",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "QB",
+      "player": "Tommy DeVito",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "RB",
+      "player": "Rhamondre Stevenson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "RB",
+      "player": "TreVeyon Henderson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "RB",
+      "player": "Antonio Gibson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "RB",
+      "player": "Lan Larison",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Stefon Diggs",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Mack Hollins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Ja'Lynn Polk",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "DeMario Douglas",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Kayshon Boutte",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Kyle Williams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "WR",
+      "player": "Efton Chism III",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "TE",
+      "player": "Hunter Henry",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "TE",
+      "player": "Austin Hooper",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "New England Patriots",
+      "position": "TE",
+      "player": "Jack Westover",
+      "rank": 3,
+      "drafted": false
+    }
+  ],
+  "pittsburgh_steelers": [
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "QB",
+      "player": "Aaron Rodgers",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "QB",
+      "player": "Mason Rudolph",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "QB",
+      "player": "Skylar Thompson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "QB",
+      "player": "Will Howard",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "RB",
+      "player": "Jaylen Warren",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "RB",
+      "player": "Kaleb Johnson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "RB",
+      "player": "Kenneth Gainwell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "WR",
+      "player": "DK Metcalf",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "WR",
+      "player": "Scotty Miller",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "WR",
+      "player": "Calvin Austin III",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "WR",
+      "player": "Ben Skowronek",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "WR",
+      "player": "Roman Wilson",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "TE",
+      "player": "Pat Freiermuth",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "TE",
+      "player": "Jonnu Smith",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "TE",
+      "player": "Darnell Washington",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Pittsburgh Steelers",
+      "position": "TE",
+      "player": "Connor Heyward",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "los_angeles_rams": [
+    {
+      "team": "Los Angeles Rams",
+      "position": "QB",
+      "player": "Matthew Stafford",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "QB",
+      "player": "Jimmy Garoppolo",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "QB",
+      "player": "Stetson Bennett",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "RB",
+      "player": "Kyren Williams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "RB",
+      "player": "Blake Corum",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "RB",
+      "player": "Jarquez Hunter",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Puka Nacua",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Jordan Whittington",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Davante Adams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Konata Mumpfield",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Tutu Atwell",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "WR",
+      "player": "Xavier Smith",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "TE",
+      "player": "Tyler Higbee",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "TE",
+      "player": "Terrance Ferguson",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "TE",
+      "player": "Colby Parkinson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Los Angeles Rams",
+      "position": "TE",
+      "player": "Davis Allen",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "detroit_lions": [
+    {
+      "team": "Detroit Lions",
+      "position": "QB",
+      "player": "Jared Goff",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "QB",
+      "player": "Kyle Allen",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "RB",
+      "player": "Jahmyr Gibbs",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "RB",
+      "player": "David Montgomery",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "RB",
+      "player": "Craig Reynolds",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "RB",
+      "player": "Sione Vaki",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "WR",
+      "player": "Amon-Ra St. Brown",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "WR",
+      "player": "Isaac TeSlaa",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "WR",
+      "player": "Jameson Williams",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "WR",
+      "player": "Dominic Lovett",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "WR",
+      "player": "Kalif Raymond",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "TE",
+      "player": "Sam LaPorta",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "TE",
+      "player": "Brock Wright",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "TE",
+      "player": "Shane Zylstra",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Detroit Lions",
+      "position": "TE",
+      "player": "Kenny Yeboah",
+      "rank": 4,
+      "drafted": false
+    }
+  ],
+  "cleveland_browns": [
+    {
+      "team": "Cleveland Browns",
+      "position": "QB",
+      "player": "Joe Flacco",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "QB",
+      "player": "Dillon Gabriel",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "QB",
+      "player": "Shedeur Sanders",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "QB",
+      "player": "Deshaun Watson",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "RB",
+      "player": "Jerome Ford",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "RB",
+      "player": "Quinshon Judkins",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "RB",
+      "player": "Dylan Sampson",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "RB",
+      "player": "Raheim Sanders",
+      "rank": 4,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Jerry Jeudy",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Isaiah Bond",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "David Bell",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Cedric Tillman",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "DeAndre Carter",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Cade McDonald",
+      "rank": 3,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Jamari Thrash",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "WR",
+      "player": "Gage Larvadain",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "TE",
+      "player": "David Njoku",
+      "rank": 1,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "TE",
+      "player": "Harold Fannin Jr.",
+      "rank": 2,
+      "drafted": false
+    },
+    {
+      "team": "Cleveland Browns",
+      "position": "TE",
+      "player": "Blake Whiteheart",
+      "rank": 3,
+      "drafted": false
+    }
+  ]
+}

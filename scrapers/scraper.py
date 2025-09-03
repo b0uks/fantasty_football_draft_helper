@@ -59,6 +59,11 @@ def scrape_espn_depth_chart(url):
                 continue
             position = position_cell.text.strip()
             
+            # Only include skill positions: QB, RB, WR, TE
+            skill_positions = ['QB', 'RB', 'WR', 'TE']
+            if position not in skill_positions:
+                continue
+            
             player_cells = player_row.find_all('td')
             
             players = [player.text.strip() for player in player_cells]
@@ -76,7 +81,8 @@ def scrape_espn_depth_chart(url):
                         'team': team_name,
                         'position': position,
                         'player': player_clean_name.strip(),
-                        'rank': i + 1
+                        'rank': i + 1,
+                        'drafted': False
                     })
 
     return team_name, depth_chart_data

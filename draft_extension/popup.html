@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=550, initial-scale=1.0">
+    <title>Fantasy Draft Tracker</title>
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🏈 Draft Tracker</h1>
+            <div class="status">
+                <span id="drafted-count">0</span> drafted
+            </div>
+        </header>
+
+        <nav class="nav-tabs">
+            <button class="tab-btn active" data-tab="drafted">Drafted Players</button>
+            <button class="tab-btn" data-tab="depth">Depth Charts</button>
+            <button class="tab-btn" data-tab="rankings">Rankings</button>
+            <button class="tab-btn" data-tab="recommendations">Recommendations</button>
+            <button class="tab-btn" data-tab="search">Player Search</button>
+        </nav>
+
+        <div class="tab-content">
+            <!-- Drafted Players Tab -->
+            <div id="drafted-tab" class="tab-pane active">
+                <div class="search-container">
+                    <input type="text" id="drafted-search" placeholder="Search drafted players..." class="search-input">
+                    <button id="clear-search" class="btn btn-secondary">✕</button>
+                </div>
+                <div class="controls">
+                    <button id="refresh-drafted" class="btn btn-secondary">🔄 Refresh</button>
+                    <button id="clear-drafted" class="btn btn-danger">🗑️ Clear All</button>
+                    <button id="export-drafted" class="btn btn-primary">📤 Export CSV</button>
+                </div>
+                <div id="drafted-list" class="player-list">
+                    <div class="empty-state">
+                        <p>No drafted players yet.</p>
+                        <p>Navigate to your ESPN draft page to start tracking.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Depth Charts Tab -->
+            <div id="depth-tab" class="tab-pane">
+                <div class="controls">
+                    <select id="team-select" class="form-control">
+                        <option value="">All Teams</option>
+                        <!-- Teams will be populated by JavaScript -->
+                    </select>
+                    <select id="position-filter" class="form-control">
+                        <option value="">All Positions</option>
+                        <option value="QB">QB - Quarterbacks</option>
+                        <option value="RB">RB - Running Backs</option>
+                        <option value="WR">WR - Wide Receivers</option>
+                        <option value="TE">TE - Tight Ends</option>
+                    </select>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="show-drafted" checked> Show Drafted
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="show-available"> Show Available
+                    </label>
+                </div>
+                <div id="depth-list" class="depth-list">
+                    <div class="empty-state">
+                        <p>Loading depth charts...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rankings Tab -->
+            <div id="rankings-tab" class="tab-pane">
+                <div class="controls">
+                    <select id="ranking-list-select" class="form-control">
+                        <option value="">Select Ranking List</option>
+                    </select>
+                    <button id="add-ranking-list" class="btn btn-primary">➕ New List</button>
+                    <button id="import-csv" class="btn btn-secondary">📁 Import CSV</button>
+                    <button id="export-rankings" class="btn btn-secondary">📤 Export</button>
+                </div>
+                <div class="ranking-controls" style="display: none;">
+                    <div class="ranking-header">
+                        <input type="text" id="ranking-list-name" placeholder="Ranking List Name" class="form-control">
+                        <button id="save-ranking-list" class="btn btn-primary">💾 Save</button>
+                        <button id="delete-ranking-list" class="btn btn-danger">🗑️ Delete</button>
+                    </div>
+                    <div class="ranking-filters">
+                        <select id="ranking-position-filter" class="form-control">
+                            <option value="">All Positions</option>
+                            <option value="QB">QB - Quarterbacks</option>
+                            <option value="RB">RB - Running Backs</option>
+                            <option value="WR">WR - Wide Receivers</option>
+                            <option value="TE">TE - Tight Ends</option>
+                        </select>
+                        <select id="ranking-team-filter" class="form-control">
+                            <option value="">All Teams</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="rankings-list" class="rankings-list">
+                    <div class="empty-state">
+                        <p>Select or create a ranking list to get started.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recommendations Tab -->
+            <div id="recommendations-tab" class="tab-pane">
+                <div class="controls">
+                    <select id="rec-ranking-list" class="form-control">
+                        <option value="">Select Ranking List</option>
+                    </select>
+                    <select id="rec-position-filter" class="form-control">
+                        <option value="">All Positions</option>
+                        <option value="QB">QB - Quarterbacks</option>
+                        <option value="RB">RB - Running Backs</option>
+                        <option value="WR">WR - Wide Receivers</option>
+                        <option value="TE">TE - Tight Ends</option>
+                    </select>
+                    <button id="refresh-recommendations" class="btn btn-primary">🔄 Refresh</button>
+                </div>
+                <div class="recommendation-sections">
+                    <div class="rec-section">
+                        <h4>🌟 Best Available</h4>
+                        <div id="best-available" class="rec-list">
+                            <div class="empty-state">
+                                <p>Select a ranking list to see recommendations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rec-section">
+                        <h4>🏃 Position Needs</h4>
+                        <div id="position-needs" class="rec-list">
+                            <div class="empty-state">
+                                <p>Draft some players to see position recommendations.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rec-section">
+                        <h4>💎 Sleepers & Value</h4>
+                        <div id="sleepers-value" class="rec-list">
+                            <div class="empty-state">
+                                <p>Looking for undervalued players...</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rec-section">
+                        <h4>👁️ Get Woke</h4>
+                        <div id="woke-list" class="rec-list">
+                            <div class="empty-state">
+                                <p>Players ranked low but high on depth chart...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Player Search Tab -->
+            <div id="search-tab" class="tab-pane">
+                <div class="search-container">
+                    <input type="text" id="player-search" placeholder="Search players..." class="search-input">
+                    <button id="search-btn" class="btn btn-primary">🔍 Search</button>
+                </div>
+                <div id="search-results" class="search-results">
+                    <div class="empty-state">
+                        <p>Enter a player name to search.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <button id="settings-btn" class="btn btn-secondary">⚙️ Settings</button>
+            <div class="league-info">
+                <span id="league-name">No League Connected</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/popup.js"></script>
+</body>
+</html>

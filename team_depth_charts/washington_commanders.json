@@ -4,7 +4,7 @@
     "position": "QB",
     "player": "Jayden Daniels",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Washington Commanders",
@@ -22,7 +22,7 @@
   },
   {
     "team": "Washington Commanders",
-    "position": "KR",
+    "position": "RB",
     "player": "Austin Ekeler",
     "rank": 1,
     "drafted": false
@@ -53,11 +53,11 @@
     "position": "WR",
     "player": "Terry McLaurin",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Washington Commanders",
-    "position": "KR",
+    "position": "WR",
     "player": "Luke McCaffrey",
     "rank": 2,
     "drafted": false
@@ -71,9 +71,9 @@
   },
   {
     "team": "Washington Commanders",
-    "position": "PR",
+    "position": "WR",
     "player": "Jaylin Lane",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -109,279 +109,6 @@
     "position": "TE",
     "player": "Colson Yankoff",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LT",
-    "player": "Laremy Tunsil",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LT",
-    "player": "Lucas Niang",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LG",
-    "player": "Brandon Coleman",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LG",
-    "player": "Chris Paul",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "C",
-    "player": "Tyler Biadasz",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RG",
-    "player": "Nick Allegretti",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RG",
-    "player": "Sam Cosmi",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RT",
-    "player": "Andrew Wylie",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RT",
-    "player": "Josh Conerly Jr.",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RT",
-    "player": "Trent Scott",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RT",
-    "player": "George Fant",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LDE",
-    "player": "Dorance Armstrong",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LDT",
-    "player": "Daron Payne",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LDT",
-    "player": "Eddie Goldman",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RDT",
-    "player": "Javon Kinlaw",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RDT",
-    "player": "Jer'Zhan Newton",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RDE",
-    "player": "Deatrich Wise Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RDE",
-    "player": "Javontae Jean-Baptiste",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "WLB",
-    "player": "Frankie Luvu",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "WLB",
-    "player": "Nick Bellore",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "MLB",
-    "player": "Bobby Wagner",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "MLB",
-    "player": "Jordan Magee",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "MLB",
-    "player": "Kain Medrano",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "MLB",
-    "player": "Ale Kaho",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "SLB",
-    "player": "Von Miller",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "SLB",
-    "player": "Jacob Martin",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LCB",
-    "player": "Trey Amos",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LCB",
-    "player": "Jonathan Jones",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "SS",
-    "player": "Will Harris",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "SS",
-    "player": "Percy Butler",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "SS",
-    "player": "Tyler Owens",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "FS",
-    "player": "Quan Martin",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "FS",
-    "player": "Jeremy Reaves",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "RCB",
-    "player": "Marshon Lattimore",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "NB",
-    "player": "Mike Sainristil",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "NB",
-    "player": "Noah Igbinoghene",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "PK",
-    "player": "Matt Gay",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "H",
-    "player": "Tress Way",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Washington Commanders",
-    "position": "LS",
-    "player": "Tyler Ott",
-    "rank": 1,
     "drafted": false
   }
 ]

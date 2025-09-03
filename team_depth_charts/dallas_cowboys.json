@@ -22,9 +22,9 @@
   },
   {
     "team": "Dallas Cowboys",
-    "position": "KR",
+    "position": "RB",
     "player": "Jaydon Blue",
-    "rank": 3,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -46,13 +46,13 @@
     "position": "WR",
     "player": "CeeDee Lamb",
     "rank": 1,
-    "drafted": true
+    "drafted": false
   },
   {
     "team": "Dallas Cowboys",
-    "position": "KR",
+    "position": "WR",
     "player": "KaVontae Turpin",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -71,9 +71,9 @@
   },
   {
     "team": "Dallas Cowboys",
-    "position": "PR",
+    "position": "WR",
     "player": "Jalen Tolbert",
-    "rank": 2,
+    "rank": 1,
     "drafted": false
   },
   {
@@ -102,335 +102,6 @@
     "position": "TE",
     "player": "John Stephens Jr.",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "FB",
-    "player": "Hunter Luepke",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LT",
-    "player": "Tyler Guyton",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LT",
-    "player": "Nate Thomas",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LG",
-    "player": "Tyler Smith",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LG",
-    "player": "T.J. Bass",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "C",
-    "player": "Cooper Beebe",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "C",
-    "player": "Brock Hoffman",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RG",
-    "player": "Tyler Booker",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RG",
-    "player": "Trevor Keegan",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RG",
-    "player": "Rob Jones",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RT",
-    "player": "Terence Steele",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RT",
-    "player": "Hakeem Adeniji",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RT",
-    "player": "Ajani Cornelius",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDE",
-    "player": "Marshawn Kneeland",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDE",
-    "player": "James Houston",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDE",
-    "player": "Payton Turner",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDT",
-    "player": "Kenny Clark",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDT",
-    "player": "Mazi Smith",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDT",
-    "player": "Jay Toia",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LDT",
-    "player": "Perrion Winfrey",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RDT",
-    "player": "Osa Odighizuwa",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RDT",
-    "player": "Solomon Thomas",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RDE",
-    "player": "Dante Fowler Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RDE",
-    "player": "Sam Williams",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RDE",
-    "player": "Donovan Ezeiruaku",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "WLB",
-    "player": "Marist Liufau",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "WLB",
-    "player": "Damone Clark",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "MLB",
-    "player": "Jack Sanborn",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "SLB",
-    "player": "Kenneth Murray Jr.",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "SLB",
-    "player": "Shemar James",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "SLB",
-    "player": "DeMarvion Overshown",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LCB",
-    "player": "DaRon Bland",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LCB",
-    "player": "Trikweze Bridges",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LCB",
-    "player": "C.J. Goodwin",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LCB",
-    "player": "Shavon Revel Jr.",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "SS",
-    "player": "Donovan Wilson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "KR",
-    "player": "Juanyeh Thomas",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "FS",
-    "player": "Malik Hooker",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "FS",
-    "player": "Markquese Bell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RCB",
-    "player": "Trevon Diggs",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RCB",
-    "player": "Kaiir Elam",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RCB",
-    "player": "Josh Butler",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "RCB",
-    "player": "Christian Matthew",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "NB",
-    "player": "Reddy Steward",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "PK",
-    "player": "Brandon Aubrey",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "H",
-    "player": "Bryan Anger",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "Dallas Cowboys",
-    "position": "LS",
-    "player": "Trent Sieg",
-    "rank": 1,
     "drafted": false
   }
 ]

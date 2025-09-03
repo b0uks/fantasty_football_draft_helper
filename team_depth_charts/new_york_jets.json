@@ -36,9 +36,9 @@
   },
   {
     "team": "New York Jets",
-    "position": "KR",
+    "position": "RB",
     "player": "Kene Nwangwu",
-    "rank": 2,
+    "rank": 4,
     "drafted": false
   },
   {
@@ -50,9 +50,9 @@
   },
   {
     "team": "New York Jets",
-    "position": "KR",
+    "position": "WR",
     "player": "Xavier Gipson",
-    "rank": 1,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -64,9 +64,9 @@
   },
   {
     "team": "New York Jets",
-    "position": "KR",
+    "position": "WR",
     "player": "Arian Smith",
-    "rank": 3,
+    "rank": 2,
     "drafted": false
   },
   {
@@ -109,300 +109,6 @@
     "position": "TE",
     "player": "Jelani Woods",
     "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "FB",
-    "player": "Andrew Beck",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LT",
-    "player": "Olu Fashanu",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LT",
-    "player": "Max Mitchell",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LG",
-    "player": "John Simpson",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "C",
-    "player": "Joe Tippmann",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "C",
-    "player": "Josh Myers",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "C",
-    "player": "Gus Hartwig",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RG",
-    "player": "Alijah Vera-Tucker",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RG",
-    "player": "Xavier Newman",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RT",
-    "player": "Armand Membou",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RT",
-    "player": "Chukwuma Okorafor",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RT",
-    "player": "Esa Pole",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LDE",
-    "player": "Will McDonald IV",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LDE",
-    "player": "Tyler Baron",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LDT",
-    "player": "Harrison Phillips",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LDT",
-    "player": "Jowon Briggs",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LDT",
-    "player": "Byron Cowart",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDT",
-    "player": "Quinnen Williams",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDT",
-    "player": "Jay Tufele",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDT",
-    "player": "Leonard Taylor",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDE",
-    "player": "Micheal Clemons",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDE",
-    "player": "Braiden McGregor",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RDE",
-    "player": "Jermaine Johnson",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "WLB",
-    "player": "Marcelino McCrary-Ball",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "WLB",
-    "player": "Cam Jones",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "MLB",
-    "player": "Jamien Sherwood",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "MLB",
-    "player": "Kiko Mauigoa",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "MLB",
-    "player": "Ja'Markis Weston",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "SLB",
-    "player": "Quincy Williams",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LCB",
-    "player": "Sauce Gardner",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LCB",
-    "player": "Qwan'tez Stiggers",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LCB",
-    "player": "Azareye'h Thomas",
-    "rank": 3,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LCB",
-    "player": "Kris Boyd",
-    "rank": 4,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RCB",
-    "player": "Tony Adams",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "SS",
-    "player": "Isaiah Oliver",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "FS",
-    "player": "Andre Cisco",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "FS",
-    "player": "Malachi Moore",
-    "rank": 2,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "RCB",
-    "player": "Brandon Stephens",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "NB",
-    "player": "Michael Carter",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "PK",
-    "player": "Nick Folk",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "H",
-    "player": "Austin McNamara",
-    "rank": 1,
-    "drafted": false
-  },
-  {
-    "team": "New York Jets",
-    "position": "LS",
-    "player": "Thomas Hennessy",
-    "rank": 1,
     "drafted": false
   }
 ]
